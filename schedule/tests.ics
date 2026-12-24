@@ -8,33 +8,16 @@ X-WR-CALDESC:Зачёты и дифференцированные зачё
 X-WR-CALNAME:БелГУ - Зачёты
 X-WR-TIMEZONE:Europe/Moscow
 BEGIN:VEVENT
-SUMMARY:История мировых религий
-DTSTART;TZID="UTC+03:00":20261217T154500
-DTEND;TZID="UTC+03:00":20261217T172000
-DTSTAMP:20261211T085115Z
-UID:2bf507c891e4ebf9b15411e7@belgu-parser
-DESCRIPTION:Тип занятия: Зачёт\nПреподаватель:
-  доц. Стрелкова Ирина Александровна\nУче
- бный корпус: №15\nАудитория: 3-8\n\nУчебные м
- атериалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?i
- d=1281\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 3-8
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Зачёт
-X-BELGU-PAIR-NUMBER:5
-X-BELGU-WORK-KIND:зач.
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Безопасность жизнедеятельности
 DTSTART;TZID="UTC+03:00":20261225T140000
 DTEND;TZID="UTC+03:00":20261225T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:445c31f59d444712af2803ff@belgu-parser
 DESCRIPTION:Тип занятия: Зачёт\nПодгруппа: 1 п/г
  \nПреподаватель: ст.преп. Разенков Павел 
  Игоревич\nУчебный корпус: №14\nАудитория: 
- 408\n\nУчебные материалы:\nВ курс: https://pegas.bsu.
- edu.ru/course/view.php?id=23078\n\nЗаметки:
+ 408\n\nУчебные материалы:\nВ курс: https://pegas.bsue
+ du.ru/course/view.php?id=23078\n\nЗаметки:
 LOCATION:Уч. корп. №14\, Ауд. 408
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Зачёт
@@ -46,13 +29,13 @@ BEGIN:VEVENT
 SUMMARY:Безопасность жизнедеятельности
 DTSTART;TZID="UTC+03:00":20261225T140000
 DTEND;TZID="UTC+03:00":20261225T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:55eb0fbc98cda08949b24fac@belgu-parser
 DESCRIPTION:Тип занятия: Зачёт\nПодгруппа: 2 п/г
  \nПреподаватель: асс. Коськова Надежда Ан
  дреевна\nУчебный корпус: №14\nАудитория: 40
- 4\n\nУчебные материалы:\nВ курс: https://pegas.bsu.ed
- u.ru/course/view.php?id=23078\n\nЗаметки:
+ 4\n\nУчебные материалы:\nВ курс: https://pegas.bsuedu
+ .ru/course/view.php?id=23078\n\nЗаметки:
 LOCATION:Уч. корп. №14\, Ауд. 404
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Зачёт
@@ -64,13 +47,13 @@ BEGIN:VEVENT
 SUMMARY:Безопасность жизнедеятельности
 DTSTART;TZID="UTC+03:00":20261225T140000
 DTEND;TZID="UTC+03:00":20261225T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:0f974c079b12f992525beeca@belgu-parser
 DESCRIPTION:Тип занятия: Зачёт\nПодгруппа: 3 п/г
  \nПреподаватель: асс. Дурманова Кристина 
  Алексеевна\nУчебный корпус: №14\nАудитори
  я: 410\n\nУчебные материалы:\nВ курс: https://pegas.
- bsu.edu.ru/course/view.php?id=23078\n\nЗаметки:
+ bsuedu.ru/course/view.php?id=23078\n\nЗаметки:
 LOCATION:Уч. корп. №14\, Ауд. 410
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Зачёт
@@ -82,13 +65,13 @@ BEGIN:VEVENT
 SUMMARY:Безопасность жизнедеятельности
 DTSTART;TZID="UTC+03:00":20261225T140000
 DTEND;TZID="UTC+03:00":20261225T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:887acc952d45f554fff44d5c@belgu-parser
 DESCRIPTION:Тип занятия: Зачёт\nПодгруппа: 4 п/г
  \nПреподаватель: асс. Раевская Мария Викт
  оровна\nУчебный корпус: №14\nАудитория: 405
- \n\nУчебные материалы:\nВ курс: https://pegas.bsu.edu
- .ru/course/view.php?id=23078\n\nЗаметки:
+ \n\nУчебные материалы:\nВ курс: https://pegas.bsuedu.
+ ru/course/view.php?id=23078\n\nЗаметки:
 LOCATION:Уч. корп. №14\, Ауд. 405
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Зачёт
@@ -100,13 +83,13 @@ BEGIN:VEVENT
 SUMMARY:Безопасность жизнедеятельности
 DTSTART;TZID="UTC+03:00":20261225T140000
 DTEND;TZID="UTC+03:00":20261225T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:78c886f6d0c0bd9368121c55@belgu-parser
 DESCRIPTION:Тип занятия: Зачёт\nПодгруппа: 5 п/г
  \nПреподаватель: доц. Киселев Владислав В
  икторович\nУчебный корпус: №14\nАудитория
  : 409\n\nУчебные материалы:\nВ курс: https://pegas.bs
- u.edu.ru/course/view.php?id=23078\n\nЗаметки:
+ uedu.ru/course/view.php?id=23078\n\nЗаметки:
 LOCATION:Уч. корп. №14\, Ауд. 409
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Зачёт
@@ -119,13 +102,68 @@ SUMMARY:Основы российской государственност
  и
 DTSTART;TZID="UTC+03:00":20261226T083000
 DTEND;TZID="UTC+03:00":20261226T100500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
+UID:ca3f48798dbaae7da3eada4a@belgu-parser
+DESCRIPTION:Тип занятия: Зачёт\nПодгруппа: 2 п/г
+ \nПреподаватель: доц. Кравец Константин В
+ икторович\n\nУчебные материалы:\nВ курс: htt
+ ps://pegas.bsuedu.ru/course/view.php?id=20853\n\nЗаметки:
+LOCATION:Онлайн
+STATUS:CONFIRMED
+X-BELGU-FULL-WORK-KIND:Зачёт
+X-BELGU-PAIR-NUMBER:1
+X-BELGU-SUBGROUP:2 п/г
+X-BELGU-WORK-KIND:зач.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы российской государственност
+ и
+DTSTART;TZID="UTC+03:00":20261226T083000
+DTEND;TZID="UTC+03:00":20261226T100500
+DTSTAMP:20261224T131207Z
+UID:178923a30948c883c7cb1084@belgu-parser
+DESCRIPTION:Тип занятия: Зачёт\nПодгруппа: 4 п/г
+ \nПреподаватель: асс. Гетьман Ксения Алек
+ сеевна\nУчебный корпус: №14\nАудитория: 306
+ \n\nУчебные материалы:\nВ курс: https://pegas.bsuedu.
+ ru/course/view.php?id=20853\n\nЗаметки:
+LOCATION:Уч. корп. №14\, Ауд. 306
+STATUS:CONFIRMED
+X-BELGU-FULL-WORK-KIND:Зачёт
+X-BELGU-PAIR-NUMBER:1
+X-BELGU-SUBGROUP:4 п/г
+X-BELGU-WORK-KIND:зач.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы российской государственност
+ и
+DTSTART;TZID="UTC+03:00":20261226T083000
+DTEND;TZID="UTC+03:00":20261226T100500
+DTSTAMP:20261224T131207Z
+UID:044514b3918102e85b28c3f3@belgu-parser
+DESCRIPTION:Тип занятия: Зачёт\nПодгруппа: 3 п/г
+ \nПреподаватель: доц. Хмелевская Ирина Ге
+ ннадиевна\n\nУчебные материалы:\nВ курс: htt
+ ps://pegas.bsuedu.ru/course/view.php?id=20853\n\nЗаметки:
+LOCATION:Онлайн
+STATUS:CONFIRMED
+X-BELGU-FULL-WORK-KIND:Зачёт
+X-BELGU-PAIR-NUMBER:1
+X-BELGU-SUBGROUP:3 п/г
+X-BELGU-WORK-KIND:зач.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы российской государственност
+ и
+DTSTART;TZID="UTC+03:00":20261226T083000
+DTEND;TZID="UTC+03:00":20261226T100500
+DTSTAMP:20261224T131207Z
 UID:b6a53b81de1f96f068cf0ba3@belgu-parser
 DESCRIPTION:Тип занятия: Зачёт\nПодгруппа: 1 п/г
  \nПреподаватель: асс. Нестеренко Виктори
  я Викторовна\nУчебный корпус: №14\nАудито
  рия: 308\n\nУчебные материалы:\nВ курс: https://pe
- gas.bsu.edu.ru/course/view.php?id=20853\n\nЗаметки:
+ gas.bsuedu.ru/course/view.php?id=20853\n\nЗаметки:
 LOCATION:Уч. корп. №14\, Ауд. 308
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Зачёт
@@ -138,70 +176,13 @@ SUMMARY:Основы российской государственност
  и
 DTSTART;TZID="UTC+03:00":20261226T083000
 DTEND;TZID="UTC+03:00":20261226T100500
-DTSTAMP:20261211T085115Z
-UID:0a669eebb5e33da494106e4e@belgu-parser
-DESCRIPTION:Тип занятия: Зачёт\nПодгруппа: 2 п/г
- \nПреподаватель: доц. Кравец Константин В
- икторович\nУчебный корпус: №14\nАудитория
- : 401\n\nУчебные материалы:\nВ курс: https://pegas.bs
- u.edu.ru/course/view.php?id=20853\n\nЗаметки:
-LOCATION:Уч. корп. №14\, Ауд. 401
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Зачёт
-X-BELGU-PAIR-NUMBER:1
-X-BELGU-SUBGROUP:2 п/г
-X-BELGU-WORK-KIND:зач.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Основы российской государственност
- и
-DTSTART;TZID="UTC+03:00":20261226T083000
-DTEND;TZID="UTC+03:00":20261226T100500
-DTSTAMP:20261211T085115Z
-UID:399c68f48f2112fa30b08eab@belgu-parser
-DESCRIPTION:Тип занятия: Зачёт\nПодгруппа: 3 п/г
- \nПреподаватель: доц. Хмелевская Ирина Ге
- ннадиевна\nУчебный корпус: №13\nАудитория
- : 2-21\n\nУчебные материалы:\nВ курс: https://pegas.b
- su.edu.ru/course/view.php?id=20853\n\nЗаметки:
-LOCATION:Уч. корп. №13\, Ауд. 2-21
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Зачёт
-X-BELGU-PAIR-NUMBER:1
-X-BELGU-SUBGROUP:3 п/г
-X-BELGU-WORK-KIND:зач.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Основы российской государственност
- и
-DTSTART;TZID="UTC+03:00":20261226T083000
-DTEND;TZID="UTC+03:00":20261226T100500
-DTSTAMP:20261211T085115Z
-UID:178923a30948c883c7cb1084@belgu-parser
-DESCRIPTION:Тип занятия: Зачёт\nПодгруппа: 4 п/г
- \nПреподаватель: асс. Гетьман Ксения Алек
- сеевна\nУчебный корпус: №14\nАудитория: 306 
- \n\nУчебные материалы:\nВ курс: https://pegas.bsu.edu
- .ru/course/view.php?id=20853\n\nЗаметки:
-LOCATION:Уч. корп. №14\, Ауд. 306 
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Зачёт
-X-BELGU-PAIR-NUMBER:1
-X-BELGU-SUBGROUP:4 п/г
-X-BELGU-WORK-KIND:зач.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Основы российской государственност
- и
-DTSTART;TZID="UTC+03:00":20261226T083000
-DTEND;TZID="UTC+03:00":20261226T100500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:d5122e97b1781efa590c9e86@belgu-parser
 DESCRIPTION:Тип занятия: Зачёт\nПодгруппа: 5 п/г
  \nПреподаватель: асс. Шматко Давид Андрее
  вич\nУчебный корпус: №13\nАудитория: 2-11\n\nУ
- чебные материалы:\nВ курс: https://pegas.bsu.edu.ru/co
- urse/view.php?id=20853\n\nЗаметки:
+ чебные материалы:\nВ курс: https://pegas.bsuedu.ru/cou
+ rse/view.php?id=20853\n\nЗаметки:
 LOCATION:Уч. корп. №13\, Ауд. 2-11
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Зачёт
@@ -213,14 +194,14 @@ BEGIN:VEVENT
 SUMMARY:Иностранный язык
 DTSTART;TZID="UTC+03:00":20261228T101500
 DTEND;TZID="UTC+03:00":20261228T115000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:31db444b9faaa0683e87d612@belgu-parser
 DESCRIPTION:Тип занятия: Зачёт\nПодгруппа: 1 п/г
  \nПреподаватель: доц. Мирошниченко Натал
  ья Сергеевна\nУчебный корпус: №17\nАудито
  рия: 4-15\, 4-17\n\nУчебные материалы:\nЭУМКД №1
- : https://pegas.bsu.edu.ru/course/view.php?id=18127\nЭУМКД №2: http
- s://pegas.bsu.edu.ru/course/view.php?id=17522\n\nЗаметки:
+ : https://pegas.bsuedu.ru/course/view.php?id=18127\nЭУМКД №2: https
+ ://pegas.bsuedu.ru/course/view.php?id=17522\n\nЗаметки:
 LOCATION:Уч. корп. №17\, Ауд. 4-15\, 4-17
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Зачёт
@@ -233,11 +214,11 @@ SUMMARY:Элективные дисциплины по физическо
  й культуре и спорту
 DTSTART;TZID="UTC+03:00":20261229T083000
 DTEND;TZID="UTC+03:00":20261229T100500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:4d50d00c6dcfdf3b0ab10c98@belgu-parser
 DESCRIPTION:Тип занятия: Зачёт\n\nУчебные матер
- иалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=20562
- \n\nЗаметки:
+ иалы:\nВ курс 1: https://pegas.bsuedu.ru/1/router.php\nВ кур
+ с 2: https://pegas.bsuedu.ru/course/view.php?id=20562\n\nЗаметки:
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Зачёт
 X-BELGU-PAIR-NUMBER:1
@@ -247,13 +228,13 @@ BEGIN:VEVENT
 SUMMARY:Физика
 DTSTART;TZID="UTC+03:00":20270111T140000
 DTEND;TZID="UTC+03:00":20270111T144500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:d6f2c4b7a2accde656223524@belgu-parser
 DESCRIPTION:Тип занятия: Зачёт\nПодгруппа: 1 п/г
  \nПреподаватель: ст.преп. Бардакова Ирина
   Николаевна\nУчебный корпус: №17\nАудитор
  ия: 4-10\n\nУчебные материалы:\nВ курс: https://peg
- as.bsu.edu.ru/course/view.php?id=7657\n\nЗаметки:
+ as.bsuedu.ru/course/view.php?id=7657\n\nЗаметки:
 LOCATION:Уч. корп. №17\, Ауд. 4-10
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Зачёт
@@ -265,13 +246,13 @@ BEGIN:VEVENT
 SUMMARY:Физика
 DTSTART;TZID="UTC+03:00":20270111T145000
 DTEND;TZID="UTC+03:00":20270111T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:b86cf5bda4cbf60d197d7f41@belgu-parser
 DESCRIPTION:Тип занятия: Зачёт\nПодгруппа: 2 п/г
  \nПреподаватель: ст.преп. Бардакова Ирина
   Николаевна\nУчебный корпус: №17\nАудитор
  ия: 4-10\n\nУчебные материалы:\nВ курс: https://peg
- as.bsu.edu.ru/course/view.php?id=7657\n\nЗаметки:
+ as.bsuedu.ru/course/view.php?id=7657\n\nЗаметки:
 LOCATION:Уч. корп. №17\, Ауд. 4-10
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Зачёт
@@ -283,13 +264,13 @@ BEGIN:VEVENT
 SUMMARY:Основы высшей математики
 DTSTART;TZID="UTC+03:00":20270112T101500
 DTEND;TZID="UTC+03:00":20270112T115000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:231e2a7eb3885bba2da528bb@belgu-parser
 DESCRIPTION:Тип занятия: Зачёт\nПреподаватель:
   доц. Резниченко Татьяна Алексеевна\nУче
  бный корпус: №17\nАудитория: 4-15\, 4-17\n\nУчеб
- ные материалы:\nВ курс: https://pegas.bsu.edu.ru/course/v
- iew.php?id=20765\n\nЗаметки:
+ ные материалы:\nВ курс: https://pegas.bsuedu.ru/course/vi
+ ew.php?id=20765\n\nЗаметки:
 LOCATION:Уч. корп. №17\, Ауд. 4-15\, 4-17
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Зачёт
@@ -300,13 +281,13 @@ BEGIN:VEVENT
 SUMMARY:Социология
 DTSTART;TZID="UTC+03:00":20270113T120000
 DTEND;TZID="UTC+03:00":20270113T133500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:c36201ef65102f45f128a766@belgu-parser
 DESCRIPTION:Тип занятия: Зачёт\nПреподаватель:
   асс. Ивашина Елена Викторовна\nУчебный к
  орпус: №15\nАудитория: 3-9\n\nУчебные матери
- алы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=690\n\n
- Заметки:
+ алы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=690\n\nЗ
+ аметки:
 LOCATION:Уч. корп. №15\, Ауд. 3-9
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Зачёт
@@ -317,13 +298,13 @@ BEGIN:VEVENT
 SUMMARY:Введение в специальность
 DTSTART;TZID="UTC+03:00":20270114T140000
 DTEND;TZID="UTC+03:00":20270114T144500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:35c61f5664d61a16e6c303a8@belgu-parser
 DESCRIPTION:Тип занятия: Дифференцированный з
  ачёт\nПодгруппа: 1 п/г\nПреподаватель: доц.
   Петина Мария Александровна\nУчебный кор
  пус: №13\nАудитория: 2-5\n\nУчебные материал
- ы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=5115\n\nЗа
+ ы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=5115\n\nЗа
  метки:
 LOCATION:Уч. корп. №13\, Ауд. 2-5
 STATUS:CONFIRMED
@@ -336,13 +317,13 @@ BEGIN:VEVENT
 SUMMARY:Введение в специальность
 DTSTART;TZID="UTC+03:00":20270114T145000
 DTEND;TZID="UTC+03:00":20270114T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:af258709d5635a4bbe386821@belgu-parser
 DESCRIPTION:Тип занятия: Дифференцированный з
  ачёт\nПодгруппа: 2 п/г\nПреподаватель: доц.
   Петина Мария Александровна\nУчебный кор
  пус: №13\nАудитория: 2-5\n\nУчебные материал
- ы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=5115\n\nЗа
+ ы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=5115\n\nЗа
  метки:
 LOCATION:Уч. корп. №13\, Ауд. 2-5
 STATUS:CONFIRMED
@@ -355,13 +336,13 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270115T120000
 DTEND;TZID="UTC+03:00":20270115T124500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:9aa294dfcc726df4ccd54da2@belgu-parser
 DESCRIPTION:Тип занятия: Зачёт\nПодгруппа: 1 п/г
  \nПреподаватель: доц. Гахова Нина Николае
  вна\nУчебный корпус: №15\nАудитория: 5-32-1\n\n
- Учебные материалы:\nВ курс: https://pegas.bsu.edu.ru/
- course/view.php?id=7981\n\nЗаметки:
+ Учебные материалы:\nВ курс: https://pegas.bsuedu.ru/c
+ ourse/view.php?id=7981\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-32-1
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Зачёт
@@ -373,13 +354,13 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270115T125000
 DTEND;TZID="UTC+03:00":20270115T133500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:85aa23c078407eb7a444ec10@belgu-parser
 DESCRIPTION:Тип занятия: Зачёт\nПодгруппа: 2 п/г
  \nПреподаватель: доц. Гахова Нина Николае
  вна\nУчебный корпус: №15\nАудитория: 5-32-1\n\n
- Учебные материалы:\nВ курс: https://pegas.bsu.edu.ru/
- course/view.php?id=7981\n\nЗаметки:
+ Учебные материалы:\nВ курс: https://pegas.bsuedu.ru/c
+ ourse/view.php?id=7981\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-32-1
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Зачёт
@@ -391,12 +372,12 @@ BEGIN:VEVENT
 SUMMARY:Русский язык и культура речи
 DTSTART;TZID="UTC+03:00":20270115T140000
 DTEND;TZID="UTC+03:00":20270115T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:7f82a457f5371fdd1d34af89@belgu-parser
 DESCRIPTION:Тип занятия: Зачёт\nПреподаватель:
   доц. Чересюк Полина Андреевна\nУчебный к
  орпус: №17\nАудитория: 4-36\n\nУчебные матери
- алы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=4840\n\n
+ алы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=4840\n\n
  Заметки:
 LOCATION:Уч. корп. №17\, Ауд. 4-36
 STATUS:CONFIRMED
@@ -408,13 +389,13 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270421T083000
 DTEND;TZID="UTC+03:00":20270421T100500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:e45c2d5e589bc9737e918923@belgu-parser
 DESCRIPTION:Тип занятия: Зачёт\nПодгруппа: 1 п/г
  \nПреподаватель: асс. Гнездилова Екатери
  на Николаевна\nУчебный корпус: №14\nАудит
  ория: 410\n\nУчебные материалы:\nВ курс: https://
- pegas.bsu.edu.ru/course/view.php?id=8818\n\nЗаметки:
+ pegas.bsuedu.ru/course/view.php?id=8818\n\nЗаметки:
 LOCATION:Уч. корп. №14\, Ауд. 410
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Зачёт
@@ -426,13 +407,13 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270421T101500
 DTEND;TZID="UTC+03:00":20270421T115000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:137490737b9b04445dcb4ce6@belgu-parser
 DESCRIPTION:Тип занятия: Зачёт\nПодгруппа: 2 п/г
  \nПреподаватель: асс. Гнездилова Екатери
  на Николаевна\nУчебный корпус: №14\nАудит
  ория: 410\n\nУчебные материалы:\nВ курс: https://
- pegas.bsu.edu.ru/course/view.php?id=8818\n\nЗаметки:
+ pegas.bsuedu.ru/course/view.php?id=8818\n\nЗаметки:
 LOCATION:Уч. корп. №14\, Ауд. 410
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Зачёт
@@ -444,31 +425,31 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270421T120000
 DTEND;TZID="UTC+03:00":20270421T133500
-DTSTAMP:20261211T085115Z
-UID:c48fbc56ad82f7ad0a49a42b@belgu-parser
-DESCRIPTION:Тип занятия: Зачёт\nПодгруппа: 3 п/г
- \nПреподаватель: доц. Титова Ирина Никола
- евна\nУчебный корпус: №13\nАудитория: 2-21\n\n
- Учебные материалы:\nВ курс: https://pegas.bsu.edu.ru/
- course/view.php?id=8818\n\nЗаметки:
-LOCATION:Уч. корп. №13\, Ауд. 2-21
+DTSTAMP:20261224T131207Z
+UID:d81d4646c8976caa44fc9b1f@belgu-parser
+DESCRIPTION:Тип занятия: Зачёт\nПодгруппа: 5 п/г
+ \nПреподаватель: доц. Осадчая Светлана Ми
+ хайловна\nУчебный корпус: №13\nАудитория: 
+ 2-19\n\nУчебные материалы:\nВ курс: https://pegas.bsu
+ edu.ru/course/view.php?id=8818\n\nЗаметки:
+LOCATION:Уч. корп. №13\, Ауд. 2-19
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Зачёт
 X-BELGU-PAIR-NUMBER:3
-X-BELGU-SUBGROUP:3 п/г
+X-BELGU-SUBGROUP:5 п/г
 X-BELGU-WORK-KIND:зач.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270421T120000
 DTEND;TZID="UTC+03:00":20270421T133500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:a5ff28792f7ef7d41d274acf@belgu-parser
 DESCRIPTION:Тип занятия: Зачёт\nПодгруппа: 4 п/г
  \nПреподаватель: доц. Целютина Татьяна Вл
  адимировна\nУчебный корпус: №13\nАудитори
  я: 2-11\n\nУчебные материалы:\nВ курс: https://pegas
- .bsu.edu.ru/course/view.php?id=8818\n\nЗаметки:
+ .bsuedu.ru/course/view.php?id=8818\n\nЗаметки:
 LOCATION:Уч. корп. №13\, Ауд. 2-11
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Зачёт
@@ -480,18 +461,18 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270421T120000
 DTEND;TZID="UTC+03:00":20270421T133500
-DTSTAMP:20261211T085115Z
-UID:d81d4646c8976caa44fc9b1f@belgu-parser
-DESCRIPTION:Тип занятия: Зачёт\nПодгруппа: 5 п/г
- \nПреподаватель: доц. Осадчая Светлана Ми
- хайловна\nУчебный корпус: №13\nАудитория: 
- 2-19\n\nУчебные материалы:\nВ курс: https://pegas.bsu
- .edu.ru/course/view.php?id=8818\n\nЗаметки:
-LOCATION:Уч. корп. №13\, Ауд. 2-19
+DTSTAMP:20261224T131207Z
+UID:c48fbc56ad82f7ad0a49a42b@belgu-parser
+DESCRIPTION:Тип занятия: Зачёт\nПодгруппа: 3 п/г
+ \nПреподаватель: доц. Титова Ирина Никола
+ евна\nУчебный корпус: №13\nАудитория: 2-21\n\n
+ Учебные материалы:\nВ курс: https://pegas.bsuedu.ru/c
+ ourse/view.php?id=8818\n\nЗаметки:
+LOCATION:Уч. корп. №13\, Ауд. 2-21
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Зачёт
 X-BELGU-PAIR-NUMBER:3
-X-BELGU-SUBGROUP:5 п/г
+X-BELGU-SUBGROUP:3 п/г
 X-BELGU-WORK-KIND:зач.
 END:VEVENT
 END:VCALENDAR

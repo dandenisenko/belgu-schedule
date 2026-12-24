@@ -7,202 +7,16 @@ X-WR-CALDESC:Лекции группы 12002605
 X-WR-CALNAME:БелГУ - Лекции
 X-WR-TIMEZONE:Europe/Moscow
 BEGIN:VEVENT
-SUMMARY:Безопасность жизнедеятельности
-DTSTART;TZID="UTC+03:00":20261208T101500
-DTEND;TZID="UTC+03:00":20261208T115000
-DTSTAMP:20261211T085115Z
-UID:01c7d70050138c702d3d7dcb@belgu-parser
-DESCRIPTION:Тип занятия: Лекция\nПреподавател
- ь: ст.преп. Разенков Павел Игоревич\nУчеб
- ный корпус: №17\nАудитория: 4-15\, 4-17\n\nУчебн
- ые материалы:\nВ курс: https://pegas.bsu.edu.ru/course/vie
- w.php?id=23078\n\nЗаметки:
-LOCATION:Уч. корп. №17\, Ауд. 4-15\, 4-17
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лекция
-X-BELGU-PAIR-NUMBER:2
-X-BELGU-WORK-KIND:лек.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Прикладное программирование
-DTSTART;TZID="UTC+03:00":20261208T120000
-DTEND;TZID="UTC+03:00":20261208T133500
-DTSTAMP:20261211T085115Z
-UID:fc2d718025bdb201ad3df51d@belgu-parser
-DESCRIPTION:Тип занятия: Лекция\nПреподавател
- ь: доц. Гахова Нина Николаевна\nУчебный к
- орпус: №15\nАудитория: 5-9\n\nУчебные матери
- алы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=7981\n\n
- Заметки:
-LOCATION:Уч. корп. №15\, Ауд. 5-9
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лекция
-X-BELGU-PAIR-NUMBER:3
-X-BELGU-WORK-KIND:лек.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Теоретические основы кибернетики
-DTSTART;TZID="UTC+03:00":20261210T140000
-DTEND;TZID="UTC+03:00":20261210T153500
-DTSTAMP:20261211T085115Z
-UID:1fc5993e696dc79cdad2ffb4@belgu-parser
-DESCRIPTION:Тип занятия: Лекция\nПреподавател
- ь: доц. Мигаль Лариса Владимировна\nУчебн
- ый корпус: №15\nАудитория: 5-9\n\nУчебные мат
- ериалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=78
- 64\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 5-9
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лекция
-X-BELGU-PAIR-NUMBER:4
-X-BELGU-WORK-KIND:лек.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Введение в специальность
-DTSTART;TZID="UTC+03:00":20261211T101500
-DTEND;TZID="UTC+03:00":20261211T115000
-DTSTAMP:20261211T085115Z
-UID:4837d4da504837e622f848a3@belgu-parser
-DESCRIPTION:Тип занятия: Лекция\nПреподавател
- ь: доц. Петина Мария Александровна\nУчебн
- ый корпус: №13\nАудитория: 2-21\n\nУчебные ма
- териалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=
- 5115\n\nЗаметки:
-LOCATION:Уч. корп. №13\, Ауд. 2-21
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лекция
-X-BELGU-PAIR-NUMBER:2
-X-BELGU-WORK-KIND:лек.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Социология
-DTSTART;TZID="UTC+03:00":20261211T120000
-DTEND;TZID="UTC+03:00":20261211T133500
-DTSTAMP:20261211T085115Z
-UID:07190129db35c8d4eb15669c@belgu-parser
-DESCRIPTION:Тип занятия: Лекция\nПреподавател
- ь: асс.\,доц. Чернышева Елена Анатольевна
- \nУчебный корпус: №15\nАудитория: 5-9\n\nУчеб
- ные материалы:\nВ курс: https://pegas.bsu.edu.ru/course/v
- iew.php?id=690\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 5-9
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лекция
-X-BELGU-PAIR-NUMBER:3
-X-BELGU-WORK-KIND:лек.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Прикладное программирование
-DTSTART;TZID="UTC+03:00":20261211T154500
-DTEND;TZID="UTC+03:00":20261211T172000
-DTSTAMP:20261211T085115Z
-UID:c707c7a72bf94c2433665d29@belgu-parser
-DESCRIPTION:Тип занятия: Лекция\nПреподавател
- ь: доц. Гахова Нина Николаевна\nУчебный к
- орпус: №15\nАудитория: 3-13\n\nУчебные матери
- алы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=7981\n\n
- Заметки:
-LOCATION:Уч. корп. №15\, Ауд. 3-13
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лекция
-X-BELGU-PAIR-NUMBER:5
-X-BELGU-WORK-KIND:лек.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Русский язык и культура речи
-DTSTART;TZID="UTC+03:00":20261212T083000
-DTEND;TZID="UTC+03:00":20261212T100500
-DTSTAMP:20261211T085115Z
-UID:a626e35fcba3753cc1241c8e@belgu-parser
-DESCRIPTION:Тип занятия: Лекция\nПреподавател
- ь: доц. Чересюк Полина Андреевна\n\nУчебны
- е материалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.
- php?id=4840\n\nЗаметки:
-LOCATION:Онлайн
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лекция
-X-BELGU-PAIR-NUMBER:1
-X-BELGU-WORK-KIND:лек.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:История России
-DTSTART;TZID="UTC+03:00":20261212T120000
-DTEND;TZID="UTC+03:00":20261212T133500
-DTSTAMP:20261211T085115Z
-UID:5f6dd75ccbc25ccff8fc9958@belgu-parser
-DESCRIPTION:Тип занятия: Лекция\nПреподавател
- ь: доц. Руднева Мария Александровна\nУчеб
- ный корпус: №15\nАудитория: 5-9\n\nУчебные ма
- териалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=
- 20835\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 5-9
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лекция
-X-BELGU-PAIR-NUMBER:3
-X-BELGU-WORK-KIND:лек.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Физика
-DTSTART;TZID="UTC+03:00":20261215T101500
-DTEND;TZID="UTC+03:00":20261215T115000
-DTSTAMP:20261211T085115Z
-UID:0e9515de8b2f51e4255afac3@belgu-parser
-DESCRIPTION:Тип занятия: Лекция\nПреподавател
- ь: проф. Малай Николай Владимирович\nУчеб
- ный корпус: №15\nАудитория: 3-8\n\nУчебные ма
- териалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=
- 7657\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 3-8
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лекция
-X-BELGU-PAIR-NUMBER:2
-X-BELGU-WORK-KIND:лек.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Теоретические основы кибернетики
-DTSTART;TZID="UTC+03:00":20261217T140000
-DTEND;TZID="UTC+03:00":20261217T153500
-DTSTAMP:20261211T085115Z
-UID:94977e47b2c61638933081cc@belgu-parser
-DESCRIPTION:Тип занятия: Лекция\nПреподавател
- ь: доц. Мигаль Лариса Владимировна\nУчебн
- ый корпус: №15\nАудитория: 5-9\n\nУчебные мат
- ериалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=78
- 64\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 5-9
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лекция
-X-BELGU-PAIR-NUMBER:4
-X-BELGU-WORK-KIND:лек.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Основы высшей математики
-DTSTART;TZID="UTC+03:00":20261218T120000
-DTEND;TZID="UTC+03:00":20261218T133500
-DTSTAMP:20261211T085115Z
-UID:a174fa92aa43cdb847c99179@belgu-parser
-DESCRIPTION:Тип занятия: Лекция\nПреподавател
- ь: доц. Ядута Анна Зауровна\nУчебный корп
- ус: №17\nАудитория: 4-15\, 4-17\n\nУчебные матер
- иалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=20765
- \n\nЗаметки:
-LOCATION:Уч. корп. №17\, Ауд. 4-15\, 4-17
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лекция
-X-BELGU-PAIR-NUMBER:3
-X-BELGU-WORK-KIND:лек.
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Теоретические основы кибернетики
 DTSTART;TZID="UTC+03:00":20261224T140000
 DTEND;TZID="UTC+03:00":20261224T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:bf362c40d584aec5054cccc8@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Мигаль Лариса Владимировна\nУчебн
  ый корпус: №15\nАудитория: 5-9\n\nУчебные мат
- ериалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=78
- 64\n\nЗаметки:
+ ериалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=786
+ 4\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-9
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -213,13 +27,13 @@ BEGIN:VEVENT
 SUMMARY:Химия
 DTSTART;TZID="UTC+03:00":20270201T083000
 DTEND;TZID="UTC+03:00":20270201T100500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:d140d825db60c218409e7ff6@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Дудина Софья Николаевна\nУчебный 
  корпус: №15\nАудитория: 5-9\n\nУчебные матер
- иалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=12431
- \n\nЗаметки:
+ иалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=12431\n
+ \nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-9
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -230,13 +44,13 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270201T101500
 DTEND;TZID="UTC+03:00":20270201T115000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:5921295005addc06a49ce8f8@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Петина Мария Александровна\nУчебн
  ый корпус: №13\nАудитория: 1-13\n\nУчебные ма
- териалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=
- 1300\n\nЗаметки:
+ териалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=1
+ 300\n\nЗаметки:
 LOCATION:Уч. корп. №13\, Ауд. 1-13
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -247,13 +61,13 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика
 DTSTART;TZID="UTC+03:00":20270202T101500
 DTEND;TZID="UTC+03:00":20270202T115000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:a6a8c1438148e166ad550ce3@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Ядута Анна Зауровна\nУчебный корп
  ус: №17\nАудитория: 4-15\, 4-17\n\nУчебные матер
- иалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=20765
- \n\nЗаметки:
+ иалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=20765\n
+ \nЗаметки:
 LOCATION:Уч. корп. №17\, Ауд. 4-15\, 4-17
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -264,13 +78,13 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270202T120000
 DTEND;TZID="UTC+03:00":20270202T133500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:19f1687382870dceb2198428@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Целютина Татьяна Владимировна\nУч
  ебный корпус: №15\nАудитория: 5-9\n\nУчебные 
- материалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php
- ?id=8818\n\nЗаметки:
+ материалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?
+ id=8818\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-9
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -281,14 +95,14 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270202T140000
 DTEND;TZID="UTC+03:00":20270202T153500
-DTSTAMP:20261211T085115Z
-UID:59d93ad6b9049dd8185e2759@belgu-parser
+DTSTAMP:20261224T131207Z
+UID:858e9377d409bfe715b2868f@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Гахова Нина Николаевна\nУчебный к
- орпус: №15\nАудитория: 5-9\n\nУчебные матери
- алы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=7981\n\n
+ орпус: №15\nАудитория: 3-8\n\nУчебные матери
+ алы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=7981\n\n
  Заметки:
-LOCATION:Уч. корп. №15\, Ауд. 5-9
+LOCATION:Уч. корп. №15\, Ауд. 3-8
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
 X-BELGU-PAIR-NUMBER:4
@@ -298,13 +112,13 @@ BEGIN:VEVENT
 SUMMARY:Химия
 DTSTART;TZID="UTC+03:00":20270203T083000
 DTEND;TZID="UTC+03:00":20270203T100500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:076bc8a4745278e42009cda7@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Дудина Софья Николаевна\nУчебный 
  корпус: №15\nАудитория: 5-9\n\nУчебные матер
- иалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=12431
- \n\nЗаметки:
+ иалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=12431\n
+ \nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-9
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -315,14 +129,14 @@ BEGIN:VEVENT
 SUMMARY:Дискретная математика
 DTSTART;TZID="UTC+03:00":20270203T101500
 DTEND;TZID="UTC+03:00":20270203T115000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:0b7cbec63bc43119e6b1fec9@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Резниченко Татьяна Алексеевна\nУч
  ебный корпус: №15\nАудитория: 5-31\n\nУчебные
-  материалы:\nЭУМКД №1: https://pegas.bsu.edu.ru/course/vie
- w.php?id=17664\nЭУМКД №2: https://pegas.bsu.edu.ru/course/view.php?
- id=6748\n\nЗаметки:
+  материалы:\nЭУМКД №1: https://pegas.bsuedu.ru/course/view
+ .php?id=17664\nЭУМКД №2: https://pegas.bsuedu.ru/course/view.php?id
+ =6748\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-31
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -333,13 +147,13 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270204T101500
 DTEND;TZID="UTC+03:00":20270204T115000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:6b442e1e9a9b925ae7d30749@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Целютина Татьяна Владимировна\nУч
  ебный корпус: №17\nАудитория: 4-15\, 4-17\n\nУче
- бные материалы:\nВ курс: https://pegas.bsu.edu.ru/course
- /view.php?id=8818\n\nЗаметки:
+ бные материалы:\nВ курс: https://pegas.bsuedu.ru/course/
+ view.php?id=8818\n\nЗаметки:
 LOCATION:Уч. корп. №17\, Ауд. 4-15\, 4-17
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -350,14 +164,14 @@ BEGIN:VEVENT
 SUMMARY:Физическая культура и спорт
 DTSTART;TZID="UTC+03:00":20270204T120000
 DTEND;TZID="UTC+03:00":20270204T133500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:0b817b1acd50ea0361eed2b3@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: ст.преп. Утенина Наталья Александровн
  а\nУчебный корпус: №21 (УСК часть 1)\nАудито
  рия: 44 легкоатлетический манеж\n\nУчебные
-  материалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.ph
- p?id=24629\n\nЗаметки:
+  материалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php
+ ?id=24629\n\nЗаметки:
 LOCATION:Уч. корп. №21 (УСК часть 1)\, Ауд. 44 легк
  оатлетический манеж
 STATUS:CONFIRMED
@@ -369,13 +183,13 @@ BEGIN:VEVENT
 SUMMARY:Экономика
 DTSTART;TZID="UTC+03:00":20270204T140000
 DTEND;TZID="UTC+03:00":20270204T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:89bec6851893128a77bdfe3a@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Борзенкова Надежда Сергеевна\nУче
  бный корпус: №15\nАудитория: 5-19\n\nУчебные 
- материалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php
- ?id=5072\n\nЗаметки:
+ материалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?
+ id=5072\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-19
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -386,13 +200,13 @@ BEGIN:VEVENT
 SUMMARY:История России
 DTSTART;TZID="UTC+03:00":20270204T154500
 DTEND;TZID="UTC+03:00":20270204T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:8ff2b5fe91856d3695c6f609@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Руднева Мария Александровна\nУчеб
  ный корпус: №15\nАудитория: 5-9\n\nУчебные ма
- териалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=
- 20835\n\nЗаметки:
+ териалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=2
+ 0835\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-9
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -403,13 +217,13 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика
 DTSTART;TZID="UTC+03:00":20270205T083000
 DTEND;TZID="UTC+03:00":20270205T100500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:f957086144cd9faee71dfb8d@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Ядута Анна Зауровна\nУчебный корп
  ус: №17\nАудитория: 4-15\, 4-17\n\nУчебные матер
- иалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=20765
- \n\nЗаметки:
+ иалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=20765\n
+ \nЗаметки:
 LOCATION:Уч. корп. №17\, Ауд. 4-15\, 4-17
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -420,14 +234,14 @@ BEGIN:VEVENT
 SUMMARY:Дискретная математика
 DTSTART;TZID="UTC+03:00":20270205T101500
 DTEND;TZID="UTC+03:00":20270205T115000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:2f10faf79d1c7930701100df@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Резниченко Татьяна Алексеевна\nУч
  ебный корпус: №17\nАудитория: 4-35\n\nУчебные
-  материалы:\nЭУМКД №1: https://pegas.bsu.edu.ru/course/vie
- w.php?id=17664\nЭУМКД №2: https://pegas.bsu.edu.ru/course/view.php?
- id=6748\n\nЗаметки:
+  материалы:\nЭУМКД №1: https://pegas.bsuedu.ru/course/view
+ .php?id=17664\nЭУМКД №2: https://pegas.bsuedu.ru/course/view.php?id
+ =6748\n\nЗаметки:
 LOCATION:Уч. корп. №17\, Ауд. 4-35
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -438,13 +252,13 @@ BEGIN:VEVENT
 SUMMARY:Экономика
 DTSTART;TZID="UTC+03:00":20270206T120000
 DTEND;TZID="UTC+03:00":20270206T133500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:898f3f8896662e52ddfc87d8@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Борзенкова Надежда Сергеевна\nУче
  бный корпус: №15\nАудитория: 3-8\n\nУчебные м
- атериалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?i
- d=5072\n\nЗаметки:
+ атериалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id
+ =5072\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 3-8
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -455,13 +269,13 @@ BEGIN:VEVENT
 SUMMARY:Философия
 DTSTART;TZID="UTC+03:00":20270206T140000
 DTEND;TZID="UTC+03:00":20270206T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:d4d45997a069b74b04ff8c6f@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Новак Маргарита Владимировна\nУче
  бный корпус: №15\nАудитория: 5-9\n\nУчебные м
- атериалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?i
- d=17518\n\nЗаметки:
+ атериалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id
+ =17518\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-9
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -472,12 +286,12 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270206T154500
 DTEND;TZID="UTC+03:00":20270206T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:3b2726775803b80c2febcaba@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Петина Мария Александровна\n\nУчеб
- ные материалы:\nВ курс: https://pegas.bsu.edu.ru/course/v
- iew.php?id=1300\n\nЗаметки:
+ ные материалы:\nВ курс: https://pegas.bsuedu.ru/course/vi
+ ew.php?id=1300\n\nЗаметки:
 LOCATION:Онлайн
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -488,13 +302,13 @@ BEGIN:VEVENT
 SUMMARY:Химия
 DTSTART;TZID="UTC+03:00":20270209T083000
 DTEND;TZID="UTC+03:00":20270209T100500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:3036620ae266f27b4aed472f@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Дудина Софья Николаевна\nУчебный 
  корпус: №15\nАудитория: 3-8\n\nУчебные матер
- иалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=12431
- \n\nЗаметки:
+ иалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=12431\n
+ \nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 3-8
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -505,13 +319,13 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика
 DTSTART;TZID="UTC+03:00":20270209T101500
 DTEND;TZID="UTC+03:00":20270209T115000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:db6f6ab9e46b32bcc32ffb7c@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Ядута Анна Зауровна\nУчебный корп
  ус: №17\nАудитория: 4-15\, 4-17\n\nУчебные матер
- иалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=20765
- \n\nЗаметки:
+ иалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=20765\n
+ \nЗаметки:
 LOCATION:Уч. корп. №17\, Ауд. 4-15\, 4-17
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -522,14 +336,14 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270209T120000
 DTEND;TZID="UTC+03:00":20270209T133500
-DTSTAMP:20261211T085115Z
-UID:90a0a7c7662efa665028334b@belgu-parser
+DTSTAMP:20261224T131207Z
+UID:f7bd7a7b0e08d6420e1767ef@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Гахова Нина Николаевна\nУчебный к
- орпус: №15\nАудитория: 5-9\n\nУчебные матери
- алы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=7981\n\n
+ орпус: №15\nАудитория: 3-9\n\nУчебные матери
+ алы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=7981\n\n
  Заметки:
-LOCATION:Уч. корп. №15\, Ауд. 5-9
+LOCATION:Уч. корп. №15\, Ауд. 3-9
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
 X-BELGU-PAIR-NUMBER:3
@@ -539,13 +353,13 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270211T101500
 DTEND;TZID="UTC+03:00":20270211T115000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:1dfc7f253d3410e1c6df6c08@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Гахова Нина Николаевна\nУчебный к
  орпус: №17\nАудитория: 4-15\, 4-17\n\nУчебные ма
- териалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=
- 7981\n\nЗаметки:
+ териалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=7
+ 981\n\nЗаметки:
 LOCATION:Уч. корп. №17\, Ауд. 4-15\, 4-17
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -556,14 +370,14 @@ BEGIN:VEVENT
 SUMMARY:Физическая культура и спорт
 DTSTART;TZID="UTC+03:00":20270211T120000
 DTEND;TZID="UTC+03:00":20270211T133500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:c6747f913cf6484d309f593a@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: ст.преп. Утенина Наталья Александровн
  а\nУчебный корпус: №21 (УСК часть 1)\nАудито
  рия: 44 легкоатлетический манеж\n\nУчебные
-  материалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.ph
- p?id=24629\n\nЗаметки:
+  материалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php
+ ?id=24629\n\nЗаметки:
 LOCATION:Уч. корп. №21 (УСК часть 1)\, Ауд. 44 легк
  оатлетический манеж
 STATUS:CONFIRMED
@@ -575,13 +389,13 @@ BEGIN:VEVENT
 SUMMARY:Философия
 DTSTART;TZID="UTC+03:00":20270211T140000
 DTEND;TZID="UTC+03:00":20270211T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:3578ec8b7ae32f5d95e7da4a@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Новак Маргарита Владимировна\nУче
  бный корпус: №17\nАудитория: 4-15\, 4-17\n\nУчеб
- ные материалы:\nВ курс: https://pegas.bsu.edu.ru/course/v
- iew.php?id=17518\n\nЗаметки:
+ ные материалы:\nВ курс: https://pegas.bsuedu.ru/course/vi
+ ew.php?id=17518\n\nЗаметки:
 LOCATION:Уч. корп. №17\, Ауд. 4-15\, 4-17
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -592,13 +406,13 @@ BEGIN:VEVENT
 SUMMARY:История России
 DTSTART;TZID="UTC+03:00":20270211T154500
 DTEND;TZID="UTC+03:00":20270211T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:8745de46f71b578ee290ce2c@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Руднева Мария Александровна\nУчеб
  ный корпус: №15\nАудитория: 5-9\n\nУчебные ма
- териалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=
- 20835\n\nЗаметки:
+ териалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=2
+ 0835\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-9
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -609,14 +423,14 @@ BEGIN:VEVENT
 SUMMARY:Дискретная математика
 DTSTART;TZID="UTC+03:00":20270212T083000
 DTEND;TZID="UTC+03:00":20270212T100500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:48bc9f83f4b0179f85285fcc@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Резниченко Татьяна Алексеевна\nУч
  ебный корпус: №15\nАудитория: 5-31\n\nУчебные
-  материалы:\nЭУМКД №1: https://pegas.bsu.edu.ru/course/vie
- w.php?id=17664\nЭУМКД №2: https://pegas.bsu.edu.ru/course/view.php?
- id=6748\n\nЗаметки:
+  материалы:\nЭУМКД №1: https://pegas.bsuedu.ru/course/view
+ .php?id=17664\nЭУМКД №2: https://pegas.bsuedu.ru/course/view.php?id
+ =6748\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-31
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -627,12 +441,12 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270213T154500
 DTEND;TZID="UTC+03:00":20270213T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:d54ea29dfab57e9365c55424@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Петина Мария Александровна\n\nУчеб
- ные материалы:\nВ курс: https://pegas.bsu.edu.ru/course/v
- iew.php?id=1300\n\nЗаметки:
+ ные материалы:\nВ курс: https://pegas.bsuedu.ru/course/vi
+ ew.php?id=1300\n\nЗаметки:
 LOCATION:Онлайн
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -643,13 +457,13 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика
 DTSTART;TZID="UTC+03:00":20270216T101500
 DTEND;TZID="UTC+03:00":20270216T115000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:737d3c4a785c43fa54ca857c@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Ядута Анна Зауровна\nУчебный корп
  ус: №17\nАудитория: 4-15\, 4-17\n\nУчебные матер
- иалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=20765
- \n\nЗаметки:
+ иалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=20765\n
+ \nЗаметки:
 LOCATION:Уч. корп. №17\, Ауд. 4-15\, 4-17
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -660,14 +474,14 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270216T120000
 DTEND;TZID="UTC+03:00":20270216T133500
-DTSTAMP:20261211T085115Z
-UID:f8995d8027aa6be562c3cee6@belgu-parser
+DTSTAMP:20261224T131207Z
+UID:59b830d6b6a29b4102095ca2@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Гахова Нина Николаевна\nУчебный к
- орпус: №15\nАудитория: 5-9\n\nУчебные матери
- алы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=7981\n\n
+ орпус: №15\nАудитория: 3-9\n\nУчебные матери
+ алы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=7981\n\n
  Заметки:
-LOCATION:Уч. корп. №15\, Ауд. 5-9
+LOCATION:Уч. корп. №15\, Ауд. 3-9
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
 X-BELGU-PAIR-NUMBER:3
@@ -677,13 +491,13 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270218T101500
 DTEND;TZID="UTC+03:00":20270218T115000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:fde3cc3815509ed47138bdaa@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Целютина Татьяна Владимировна\nУч
  ебный корпус: №17\nАудитория: 4-15\, 4-17\n\nУче
- бные материалы:\nВ курс: https://pegas.bsu.edu.ru/course
- /view.php?id=8818\n\nЗаметки:
+ бные материалы:\nВ курс: https://pegas.bsuedu.ru/course/
+ view.php?id=8818\n\nЗаметки:
 LOCATION:Уч. корп. №17\, Ауд. 4-15\, 4-17
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -694,14 +508,14 @@ BEGIN:VEVENT
 SUMMARY:Физическая культура и спорт
 DTSTART;TZID="UTC+03:00":20270218T120000
 DTEND;TZID="UTC+03:00":20270218T133500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:3b54c26492de519839373a86@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: ст.преп. Утенина Наталья Александровн
  а\nУчебный корпус: №21 (УСК часть 1)\nАудито
  рия: 44 легкоатлетический манеж\n\nУчебные
-  материалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.ph
- p?id=24629\n\nЗаметки:
+  материалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php
+ ?id=24629\n\nЗаметки:
 LOCATION:Уч. корп. №21 (УСК часть 1)\, Ауд. 44 легк
  оатлетический манеж
 STATUS:CONFIRMED
@@ -713,13 +527,13 @@ BEGIN:VEVENT
 SUMMARY:Экономика
 DTSTART;TZID="UTC+03:00":20270218T140000
 DTEND;TZID="UTC+03:00":20270218T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:0168421de2ed061556f11815@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Борзенкова Надежда Сергеевна\nУче
  бный корпус: №15\nАудитория: 5-19\n\nУчебные 
- материалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php
- ?id=5072\n\nЗаметки:
+ материалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?
+ id=5072\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-19
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -730,13 +544,13 @@ BEGIN:VEVENT
 SUMMARY:История России
 DTSTART;TZID="UTC+03:00":20270218T154500
 DTEND;TZID="UTC+03:00":20270218T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:05bb920f8b489f1f4235eae9@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Руднева Мария Александровна\nУчеб
  ный корпус: №15\nАудитория: 5-9\n\nУчебные ма
- териалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=
- 20835\n\nЗаметки:
+ териалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=2
+ 0835\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-9
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -747,14 +561,14 @@ BEGIN:VEVENT
 SUMMARY:Дискретная математика
 DTSTART;TZID="UTC+03:00":20270219T083000
 DTEND;TZID="UTC+03:00":20270219T100500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:25e21913bd39585aa2fe5fa6@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Резниченко Татьяна Алексеевна\nУч
  ебный корпус: №15\nАудитория: 5-31\n\nУчебные
-  материалы:\nЭУМКД №1: https://pegas.bsu.edu.ru/course/vie
- w.php?id=17664\nЭУМКД №2: https://pegas.bsu.edu.ru/course/view.php?
- id=6748\n\nЗаметки:
+  материалы:\nЭУМКД №1: https://pegas.bsuedu.ru/course/view
+ .php?id=17664\nЭУМКД №2: https://pegas.bsuedu.ru/course/view.php?id
+ =6748\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-31
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -765,13 +579,13 @@ BEGIN:VEVENT
 SUMMARY:Философия
 DTSTART;TZID="UTC+03:00":20270225T140000
 DTEND;TZID="UTC+03:00":20270225T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:57be11b5370ffe2788ac877c@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Новак Маргарита Владимировна\nУче
  бный корпус: №17\nАудитория: 4-15\, 4-17\n\nУчеб
- ные материалы:\nВ курс: https://pegas.bsu.edu.ru/course/v
- iew.php?id=17518\n\nЗаметки:
+ ные материалы:\nВ курс: https://pegas.bsuedu.ru/course/vi
+ ew.php?id=17518\n\nЗаметки:
 LOCATION:Уч. корп. №17\, Ауд. 4-15\, 4-17
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -782,13 +596,13 @@ BEGIN:VEVENT
 SUMMARY:История России
 DTSTART;TZID="UTC+03:00":20270225T154500
 DTEND;TZID="UTC+03:00":20270225T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:f269d4b14169bfbf023f9830@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Руднева Мария Александровна\nУчеб
  ный корпус: №15\nАудитория: 5-9\n\nУчебные ма
- териалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=
- 20835\n\nЗаметки:
+ териалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=2
+ 0835\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-9
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -799,14 +613,14 @@ BEGIN:VEVENT
 SUMMARY:Дискретная математика
 DTSTART;TZID="UTC+03:00":20270226T083000
 DTEND;TZID="UTC+03:00":20270226T100500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:afceb1c0a3cc1862643a57a3@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Резниченко Татьяна Алексеевна\nУч
  ебный корпус: №15\nАудитория: 5-31\n\nУчебные
-  материалы:\nЭУМКД №1: https://pegas.bsu.edu.ru/course/vie
- w.php?id=17664\nЭУМКД №2: https://pegas.bsu.edu.ru/course/view.php?
- id=6748\n\nЗаметки:
+  материалы:\nЭУМКД №1: https://pegas.bsuedu.ru/course/view
+ .php?id=17664\nЭУМКД №2: https://pegas.bsuedu.ru/course/view.php?id
+ =6748\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-31
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -817,12 +631,12 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270227T154500
 DTEND;TZID="UTC+03:00":20270227T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:731529d6d5d6f7314cbccdb1@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Петина Мария Александровна\n\nУчеб
- ные материалы:\nВ курс: https://pegas.bsu.edu.ru/course/v
- iew.php?id=1300\n\nЗаметки:
+ ные материалы:\nВ курс: https://pegas.bsuedu.ru/course/vi
+ ew.php?id=1300\n\nЗаметки:
 LOCATION:Онлайн
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -833,13 +647,13 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика
 DTSTART;TZID="UTC+03:00":20270302T101500
 DTEND;TZID="UTC+03:00":20270302T115000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:1156b017bc146a7a1856dec0@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Ядута Анна Зауровна\nУчебный корп
  ус: №17\nАудитория: 4-15\, 4-17\n\nУчебные матер
- иалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=20765
- \n\nЗаметки:
+ иалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=20765\n
+ \nЗаметки:
 LOCATION:Уч. корп. №17\, Ауд. 4-15\, 4-17
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -850,12 +664,12 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270302T120000
 DTEND;TZID="UTC+03:00":20270302T133500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:6c474d63ae92c128ee804b29@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Гахова Нина Николаевна\nУчебный к
  орпус: №15\nАудитория: 3-8\n\nУчебные матери
- алы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=7981\n\n
+ алы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=7981\n\n
  Заметки:
 LOCATION:Уч. корп. №15\, Ауд. 3-8
 STATUS:CONFIRMED
@@ -867,13 +681,13 @@ BEGIN:VEVENT
 SUMMARY:Экономика
 DTSTART;TZID="UTC+03:00":20270304T140000
 DTEND;TZID="UTC+03:00":20270304T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:9e254cdadf8de33f0aecb470@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Борзенкова Надежда Сергеевна\nУче
  бный корпус: №15\nАудитория: 5-19\n\nУчебные 
- материалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php
- ?id=5072\n\nЗаметки:
+ материалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?
+ id=5072\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-19
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -884,13 +698,13 @@ BEGIN:VEVENT
 SUMMARY:История России
 DTSTART;TZID="UTC+03:00":20270304T154500
 DTEND;TZID="UTC+03:00":20270304T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:9391fb01e6ce3b95a114b86e@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Руднева Мария Александровна\nУчеб
  ный корпус: №15\nАудитория: 5-9\n\nУчебные ма
- териалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=
- 20835\n\nЗаметки:
+ териалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=2
+ 0835\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-9
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -901,14 +715,14 @@ BEGIN:VEVENT
 SUMMARY:Дискретная математика
 DTSTART;TZID="UTC+03:00":20270305T083000
 DTEND;TZID="UTC+03:00":20270305T100500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:235ba374616ce3bb891755cb@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Резниченко Татьяна Алексеевна\nУч
  ебный корпус: №15\nАудитория: 5-31\n\nУчебные
-  материалы:\nЭУМКД №1: https://pegas.bsu.edu.ru/course/vie
- w.php?id=17664\nЭУМКД №2: https://pegas.bsu.edu.ru/course/view.php?
- id=6748\n\nЗаметки:
+  материалы:\nЭУМКД №1: https://pegas.bsuedu.ru/course/view
+ .php?id=17664\nЭУМКД №2: https://pegas.bsuedu.ru/course/view.php?id
+ =6748\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-31
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -919,13 +733,13 @@ BEGIN:VEVENT
 SUMMARY:Химия
 DTSTART;TZID="UTC+03:00":20270309T083000
 DTEND;TZID="UTC+03:00":20270309T100500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:c6a6a02d5552b27c4242064f@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Дудина Софья Николаевна\nУчебный 
  корпус: №15\nАудитория: 3-8\n\nУчебные матер
- иалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=12431
- \n\nЗаметки:
+ иалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=12431\n
+ \nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 3-8
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -936,13 +750,13 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика
 DTSTART;TZID="UTC+03:00":20270309T101500
 DTEND;TZID="UTC+03:00":20270309T115000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:e61f8abf7cc04c934fd31b1f@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Ядута Анна Зауровна\nУчебный корп
  ус: №17\nАудитория: 4-15\, 4-17\n\nУчебные матер
- иалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=20765
- \n\nЗаметки:
+ иалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=20765\n
+ \nЗаметки:
 LOCATION:Уч. корп. №17\, Ауд. 4-15\, 4-17
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -953,12 +767,12 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270309T120000
 DTEND;TZID="UTC+03:00":20270309T133500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:2c828f7b4d8b3ef9a67eb557@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Гахова Нина Николаевна\nУчебный к
  орпус: №15\nАудитория: 3-8\n\nУчебные матери
- алы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=7981\n\n
+ алы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=7981\n\n
  Заметки:
 LOCATION:Уч. корп. №15\, Ауд. 3-8
 STATUS:CONFIRMED
@@ -970,13 +784,13 @@ BEGIN:VEVENT
 SUMMARY:Философия
 DTSTART;TZID="UTC+03:00":20270311T140000
 DTEND;TZID="UTC+03:00":20270311T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:13b3521042810fd005a64948@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Новак Маргарита Владимировна\nУче
  бный корпус: №17\nАудитория: 4-15\, 4-17\n\nУчеб
- ные материалы:\nВ курс: https://pegas.bsu.edu.ru/course/v
- iew.php?id=17518\n\nЗаметки:
+ ные материалы:\nВ курс: https://pegas.bsuedu.ru/course/vi
+ ew.php?id=17518\n\nЗаметки:
 LOCATION:Уч. корп. №17\, Ауд. 4-15\, 4-17
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -987,13 +801,13 @@ BEGIN:VEVENT
 SUMMARY:История России
 DTSTART;TZID="UTC+03:00":20270311T154500
 DTEND;TZID="UTC+03:00":20270311T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:5dd244609d8ba9a7296584af@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Руднева Мария Александровна\nУчеб
  ный корпус: №15\nАудитория: 5-9\n\nУчебные ма
- териалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=
- 20835\n\nЗаметки:
+ териалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=2
+ 0835\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-9
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -1004,14 +818,14 @@ BEGIN:VEVENT
 SUMMARY:Дискретная математика
 DTSTART;TZID="UTC+03:00":20270312T083000
 DTEND;TZID="UTC+03:00":20270312T100500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:14a2b4790b5b52b283fc67db@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Резниченко Татьяна Алексеевна\nУч
  ебный корпус: №15\nАудитория: 5-31\n\nУчебные
-  материалы:\nЭУМКД №1: https://pegas.bsu.edu.ru/course/vie
- w.php?id=17664\nЭУМКД №2: https://pegas.bsu.edu.ru/course/view.php?
- id=6748\n\nЗаметки:
+  материалы:\nЭУМКД №1: https://pegas.bsuedu.ru/course/view
+ .php?id=17664\nЭУМКД №2: https://pegas.bsuedu.ru/course/view.php?id
+ =6748\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-31
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -1022,12 +836,12 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270313T154500
 DTEND;TZID="UTC+03:00":20270313T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:2d2c8bf6ae3a8e2a51c6d8d2@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Петина Мария Александровна\n\nУчеб
- ные материалы:\nВ курс: https://pegas.bsu.edu.ru/course/v
- iew.php?id=1300\n\nЗаметки:
+ ные материалы:\nВ курс: https://pegas.bsuedu.ru/course/vi
+ ew.php?id=1300\n\nЗаметки:
 LOCATION:Онлайн
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -1038,13 +852,13 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика
 DTSTART;TZID="UTC+03:00":20270316T101500
 DTEND;TZID="UTC+03:00":20270316T115000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:3fdc51f5f1a95a82d97badea@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Ядута Анна Зауровна\nУчебный корп
  ус: №17\nАудитория: 4-15\, 4-17\n\nУчебные матер
- иалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=20765
- \n\nЗаметки:
+ иалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=20765\n
+ \nЗаметки:
 LOCATION:Уч. корп. №17\, Ауд. 4-15\, 4-17
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -1055,12 +869,12 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270316T120000
 DTEND;TZID="UTC+03:00":20270316T133500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:9bc5e944c2eb35a8abef8ce9@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Гахова Нина Николаевна\nУчебный к
  орпус: №15\nАудитория: 3-8\n\nУчебные матери
- алы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=7981\n\n
+ алы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=7981\n\n
  Заметки:
 LOCATION:Уч. корп. №15\, Ауд. 3-8
 STATUS:CONFIRMED
@@ -1072,13 +886,13 @@ BEGIN:VEVENT
 SUMMARY:Экономика
 DTSTART;TZID="UTC+03:00":20270318T140000
 DTEND;TZID="UTC+03:00":20270318T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:b13476cec9183613539f1831@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Борзенкова Надежда Сергеевна\nУче
  бный корпус: №15\nАудитория: 5-19\n\nУчебные 
- материалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php
- ?id=5072\n\nЗаметки:
+ материалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?
+ id=5072\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-19
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -1089,13 +903,13 @@ BEGIN:VEVENT
 SUMMARY:История России
 DTSTART;TZID="UTC+03:00":20270318T154500
 DTEND;TZID="UTC+03:00":20270318T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:dba2bd5534d8797c9713b5fa@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Руднева Мария Александровна\nУчеб
  ный корпус: №15\nАудитория: 5-9\n\nУчебные ма
- териалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=
- 20835\n\nЗаметки:
+ териалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=2
+ 0835\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-9
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -1106,13 +920,13 @@ BEGIN:VEVENT
 SUMMARY:Химия
 DTSTART;TZID="UTC+03:00":20270323T083000
 DTEND;TZID="UTC+03:00":20270323T100500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:7b98f115b9958f954913e246@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Дудина Софья Николаевна\nУчебный 
  корпус: №15\nАудитория: 3-8\n\nУчебные матер
- иалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=12431
- \n\nЗаметки:
+ иалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=12431\n
+ \nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 3-8
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -1123,13 +937,13 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика
 DTSTART;TZID="UTC+03:00":20270323T101500
 DTEND;TZID="UTC+03:00":20270323T115000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:6744ad21e95351d27cc8c2e0@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Ядута Анна Зауровна\nУчебный корп
  ус: №17\nАудитория: 4-15\, 4-17\n\nУчебные матер
- иалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=20765
- \n\nЗаметки:
+ иалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=20765\n
+ \nЗаметки:
 LOCATION:Уч. корп. №17\, Ауд. 4-15\, 4-17
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -1140,12 +954,12 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270323T120000
 DTEND;TZID="UTC+03:00":20270323T133500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:790bc463f6df3989d6306fb0@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Гахова Нина Николаевна\nУчебный к
  орпус: №15\nАудитория: 3-8\n\nУчебные матери
- алы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=7981\n\n
+ алы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=7981\n\n
  Заметки:
 LOCATION:Уч. корп. №15\, Ауд. 3-8
 STATUS:CONFIRMED
@@ -1157,13 +971,13 @@ BEGIN:VEVENT
 SUMMARY:Философия
 DTSTART;TZID="UTC+03:00":20270325T140000
 DTEND;TZID="UTC+03:00":20270325T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:adeec583d52fc740a6b56cb3@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Новак Маргарита Владимировна\nУче
  бный корпус: №17\nАудитория: 4-15\, 4-17\n\nУчеб
- ные материалы:\nВ курс: https://pegas.bsu.edu.ru/course/v
- iew.php?id=17518\n\nЗаметки:
+ ные материалы:\nВ курс: https://pegas.bsuedu.ru/course/vi
+ ew.php?id=17518\n\nЗаметки:
 LOCATION:Уч. корп. №17\, Ауд. 4-15\, 4-17
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -1174,13 +988,13 @@ BEGIN:VEVENT
 SUMMARY:История России
 DTSTART;TZID="UTC+03:00":20270325T154500
 DTEND;TZID="UTC+03:00":20270325T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:5db3c515ea9399be6b11f930@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Руднева Мария Александровна\nУчеб
  ный корпус: №15\nАудитория: 5-9\n\nУчебные ма
- териалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=
- 20835\n\nЗаметки:
+ териалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=2
+ 0835\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-9
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -1191,14 +1005,14 @@ BEGIN:VEVENT
 SUMMARY:Дискретная математика
 DTSTART;TZID="UTC+03:00":20270326T083000
 DTEND;TZID="UTC+03:00":20270326T100500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:913ce1dd4b59c49ae1d1da4c@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Резниченко Татьяна Алексеевна\nУч
  ебный корпус: №15\nАудитория: 5-31\n\nУчебные
-  материалы:\nЭУМКД №1: https://pegas.bsu.edu.ru/course/vie
- w.php?id=17664\nЭУМКД №2: https://pegas.bsu.edu.ru/course/view.php?
- id=6748\n\nЗаметки:
+  материалы:\nЭУМКД №1: https://pegas.bsuedu.ru/course/view
+ .php?id=17664\nЭУМКД №2: https://pegas.bsuedu.ru/course/view.php?id
+ =6748\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-31
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -1209,12 +1023,12 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270327T154500
 DTEND;TZID="UTC+03:00":20270327T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:b313bab57fb027e18a602692@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Петина Мария Александровна\n\nУчеб
- ные материалы:\nВ курс: https://pegas.bsu.edu.ru/course/v
- iew.php?id=1300\n\nЗаметки:
+ ные материалы:\nВ курс: https://pegas.bsuedu.ru/course/vi
+ ew.php?id=1300\n\nЗаметки:
 LOCATION:Онлайн
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -1225,13 +1039,13 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика
 DTSTART;TZID="UTC+03:00":20270330T101500
 DTEND;TZID="UTC+03:00":20270330T115000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:c0fad3f483c30d9bdda9d682@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Ядута Анна Зауровна\nУчебный корп
  ус: №17\nАудитория: 4-15\, 4-17\n\nУчебные матер
- иалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=20765
- \n\nЗаметки:
+ иалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=20765\n
+ \nЗаметки:
 LOCATION:Уч. корп. №17\, Ауд. 4-15\, 4-17
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -1242,12 +1056,12 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270330T120000
 DTEND;TZID="UTC+03:00":20270330T133500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:fd0677f2946300e464f883d1@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Гахова Нина Николаевна\nУчебный к
  орпус: №15\nАудитория: 3-8\n\nУчебные матери
- алы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=7981\n\n
+ алы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=7981\n\n
  Заметки:
 LOCATION:Уч. корп. №15\, Ауд. 3-8
 STATUS:CONFIRMED
@@ -1259,13 +1073,13 @@ BEGIN:VEVENT
 SUMMARY:Экономика
 DTSTART;TZID="UTC+03:00":20270401T140000
 DTEND;TZID="UTC+03:00":20270401T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:d495f744d0566bda3aa1496b@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Борзенкова Надежда Сергеевна\nУче
  бный корпус: №15\nАудитория: 5-19\n\nУчебные 
- материалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php
- ?id=5072\n\nЗаметки:
+ материалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?
+ id=5072\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-19
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -1276,13 +1090,13 @@ BEGIN:VEVENT
 SUMMARY:История России
 DTSTART;TZID="UTC+03:00":20270401T154500
 DTEND;TZID="UTC+03:00":20270401T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:6d7071be73805e70cd73ec9b@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Руднева Мария Александровна\nУчеб
  ный корпус: №15\nАудитория: 5-9\n\nУчебные ма
- териалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=
- 20835\n\nЗаметки:
+ териалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=2
+ 0835\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-9
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -1293,13 +1107,13 @@ BEGIN:VEVENT
 SUMMARY:Химия
 DTSTART;TZID="UTC+03:00":20270406T083000
 DTEND;TZID="UTC+03:00":20270406T100500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:d818855cc4827f2560040f03@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Дудина Софья Николаевна\nУчебный 
  корпус: №15\nАудитория: 3-8\n\nУчебные матер
- иалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=12431
- \n\nЗаметки:
+ иалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=12431\n
+ \nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 3-8
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -1310,13 +1124,13 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика
 DTSTART;TZID="UTC+03:00":20270406T101500
 DTEND;TZID="UTC+03:00":20270406T115000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:e47f0c81a1d8808314d1a500@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Ядута Анна Зауровна\nУчебный корп
  ус: №17\nАудитория: 4-15\, 4-17\n\nУчебные матер
- иалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=20765
- \n\nЗаметки:
+ иалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=20765\n
+ \nЗаметки:
 LOCATION:Уч. корп. №17\, Ауд. 4-15\, 4-17
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -1327,12 +1141,12 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270406T120000
 DTEND;TZID="UTC+03:00":20270406T133500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:68770ba9e0e23af7859bdac2@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Гахова Нина Николаевна\nУчебный к
  орпус: №15\nАудитория: 3-8\n\nУчебные матери
- алы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=7981\n\n
+ алы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=7981\n\n
  Заметки:
 LOCATION:Уч. корп. №15\, Ауд. 3-8
 STATUS:CONFIRMED
@@ -1344,13 +1158,13 @@ BEGIN:VEVENT
 SUMMARY:Философия
 DTSTART;TZID="UTC+03:00":20270408T140000
 DTEND;TZID="UTC+03:00":20270408T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:d4cc5dd5bef7694047bb91cb@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Новак Маргарита Владимировна\nУче
  бный корпус: №17\nАудитория: 4-15\, 4-17\n\nУчеб
- ные материалы:\nВ курс: https://pegas.bsu.edu.ru/course/v
- iew.php?id=17518\n\nЗаметки:
+ ные материалы:\nВ курс: https://pegas.bsuedu.ru/course/vi
+ ew.php?id=17518\n\nЗаметки:
 LOCATION:Уч. корп. №17\, Ауд. 4-15\, 4-17
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -1361,13 +1175,13 @@ BEGIN:VEVENT
 SUMMARY:История России
 DTSTART;TZID="UTC+03:00":20270408T154500
 DTEND;TZID="UTC+03:00":20270408T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:8f2174912fc1c93443a82439@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Руднева Мария Александровна\nУчеб
  ный корпус: №15\nАудитория: 5-9\n\nУчебные ма
- териалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=
- 20835\n\nЗаметки:
+ териалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=2
+ 0835\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-9
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -1378,14 +1192,14 @@ BEGIN:VEVENT
 SUMMARY:Дискретная математика
 DTSTART;TZID="UTC+03:00":20270409T083000
 DTEND;TZID="UTC+03:00":20270409T100500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:58b6674c553af1c0356bd18b@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Резниченко Татьяна Алексеевна\nУч
  ебный корпус: №15\nАудитория: 5-31\n\nУчебные
-  материалы:\nЭУМКД №1: https://pegas.bsu.edu.ru/course/vie
- w.php?id=17664\nЭУМКД №2: https://pegas.bsu.edu.ru/course/view.php?
- id=6748\n\nЗаметки:
+  материалы:\nЭУМКД №1: https://pegas.bsuedu.ru/course/view
+ .php?id=17664\nЭУМКД №2: https://pegas.bsuedu.ru/course/view.php?id
+ =6748\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-31
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -1396,12 +1210,12 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270410T154500
 DTEND;TZID="UTC+03:00":20270410T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:0a3cadfd402119c0eabb9978@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Петина Мария Александровна\n\nУчеб
- ные материалы:\nВ курс: https://pegas.bsu.edu.ru/course/v
- iew.php?id=1300\n\nЗаметки:
+ ные материалы:\nВ курс: https://pegas.bsuedu.ru/course/vi
+ ew.php?id=1300\n\nЗаметки:
 LOCATION:Онлайн
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -1412,13 +1226,13 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика
 DTSTART;TZID="UTC+03:00":20270413T101500
 DTEND;TZID="UTC+03:00":20270413T115000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:4493822027e0274457cfe2d0@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Ядута Анна Зауровна\nУчебный корп
  ус: №17\nАудитория: 4-15\, 4-17\n\nУчебные матер
- иалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=20765
- \n\nЗаметки:
+ иалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=20765\n
+ \nЗаметки:
 LOCATION:Уч. корп. №17\, Ауд. 4-15\, 4-17
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -1429,12 +1243,12 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270413T120000
 DTEND;TZID="UTC+03:00":20270413T133500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:63ef8b72852ca468aa9bd43f@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Гахова Нина Николаевна\nУчебный к
  орпус: №15\nАудитория: 3-8\n\nУчебные матери
- алы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=7981\n\n
+ алы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=7981\n\n
  Заметки:
 LOCATION:Уч. корп. №15\, Ауд. 3-8
 STATUS:CONFIRMED
@@ -1446,13 +1260,13 @@ BEGIN:VEVENT
 SUMMARY:Экономика
 DTSTART;TZID="UTC+03:00":20270415T140000
 DTEND;TZID="UTC+03:00":20270415T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:6948a378460472a04aaaac5b@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Борзенкова Надежда Сергеевна\nУче
  бный корпус: №15\nАудитория: 5-19\n\nУчебные 
- материалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php
- ?id=5072\n\nЗаметки:
+ материалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?
+ id=5072\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-19
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -1463,13 +1277,13 @@ BEGIN:VEVENT
 SUMMARY:История России
 DTSTART;TZID="UTC+03:00":20270415T154500
 DTEND;TZID="UTC+03:00":20270415T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:7e0ca4a86af5bc06c5b4e711@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Руднева Мария Александровна\nУчеб
  ный корпус: №15\nАудитория: 5-9\n\nУчебные ма
- териалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=
- 20835\n\nЗаметки:
+ териалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=2
+ 0835\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-9
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -1480,13 +1294,13 @@ BEGIN:VEVENT
 SUMMARY:Химия
 DTSTART;TZID="UTC+03:00":20270420T083000
 DTEND;TZID="UTC+03:00":20270420T100500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:35adc79083b93ec1415fd5aa@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Дудина Софья Николаевна\nУчебный 
  корпус: №15\nАудитория: 3-8\n\nУчебные матер
- иалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=12431
- \n\nЗаметки:
+ иалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=12431\n
+ \nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 3-8
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -1497,13 +1311,13 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика
 DTSTART;TZID="UTC+03:00":20270420T101500
 DTEND;TZID="UTC+03:00":20270420T115000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:2fabe1121664c07ad670797a@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Ядута Анна Зауровна\nУчебный корп
  ус: №17\nАудитория: 4-15\, 4-17\n\nУчебные матер
- иалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=20765
- \n\nЗаметки:
+ иалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=20765\n
+ \nЗаметки:
 LOCATION:Уч. корп. №17\, Ауд. 4-15\, 4-17
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -1514,12 +1328,12 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270420T120000
 DTEND;TZID="UTC+03:00":20270420T133500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:294e6eed5ab86a3e5f9a509a@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Гахова Нина Николаевна\nУчебный к
  орпус: №15\nАудитория: 3-8\n\nУчебные матери
- алы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=7981\n\n
+ алы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=7981\n\n
  Заметки:
 LOCATION:Уч. корп. №15\, Ауд. 3-8
 STATUS:CONFIRMED
@@ -1531,13 +1345,13 @@ BEGIN:VEVENT
 SUMMARY:Философия
 DTSTART;TZID="UTC+03:00":20270422T140000
 DTEND;TZID="UTC+03:00":20270422T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:2d214993bd1d5e5a4c05299d@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Новак Маргарита Владимировна\nУче
  бный корпус: №17\nАудитория: 4-15\, 4-17\n\nУчеб
- ные материалы:\nВ курс: https://pegas.bsu.edu.ru/course/v
- iew.php?id=17518\n\nЗаметки:
+ ные материалы:\nВ курс: https://pegas.bsuedu.ru/course/vi
+ ew.php?id=17518\n\nЗаметки:
 LOCATION:Уч. корп. №17\, Ауд. 4-15\, 4-17
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -1548,13 +1362,13 @@ BEGIN:VEVENT
 SUMMARY:История России
 DTSTART;TZID="UTC+03:00":20270422T154500
 DTEND;TZID="UTC+03:00":20270422T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:029d1dd0d1f3054fcdd53c47@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Руднева Мария Александровна\nУчеб
  ный корпус: №15\nАудитория: 5-9\n\nУчебные ма
- териалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php?id=
- 20835\n\nЗаметки:
+ териалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=2
+ 0835\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-9
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -1565,14 +1379,14 @@ BEGIN:VEVENT
 SUMMARY:Дискретная математика
 DTSTART;TZID="UTC+03:00":20270423T083000
 DTEND;TZID="UTC+03:00":20270423T100500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:5352ae36cf079a44ce50f18e@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Резниченко Татьяна Алексеевна\nУч
  ебный корпус: №15\nАудитория: 5-31\n\nУчебные
-  материалы:\nЭУМКД №1: https://pegas.bsu.edu.ru/course/vie
- w.php?id=17664\nЭУМКД №2: https://pegas.bsu.edu.ru/course/view.php?
- id=6748\n\nЗаметки:
+  материалы:\nЭУМКД №1: https://pegas.bsuedu.ru/course/view
+ .php?id=17664\nЭУМКД №2: https://pegas.bsuedu.ru/course/view.php?id
+ =6748\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-31
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция
@@ -1583,12 +1397,199 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270424T154500
 DTEND;TZID="UTC+03:00":20270424T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:afb0e30e22f63dc625ed4d88@belgu-parser
 DESCRIPTION:Тип занятия: Лекция\nПреподавател
  ь: доц. Петина Мария Александровна\n\nУчеб
- ные материалы:\nВ курс: https://pegas.bsu.edu.ru/course/v
- iew.php?id=1300\n\nЗаметки:
+ ные материалы:\nВ курс: https://pegas.bsuedu.ru/course/vi
+ ew.php?id=1300\n\nЗаметки:
+LOCATION:Онлайн
+STATUS:CONFIRMED
+X-BELGU-FULL-WORK-KIND:Лекция
+X-BELGU-PAIR-NUMBER:5
+X-BELGU-WORK-KIND:лек.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Высшая математика
+DTSTART;TZID="UTC+03:00":20270427T101500
+DTEND;TZID="UTC+03:00":20270427T115000
+DTSTAMP:20261224T131207Z
+UID:0b9e988ca53e981a6402436b@belgu-parser
+DESCRIPTION:Тип занятия: Лекция\nПреподавател
+ ь: доц. Ядута Анна Зауровна\nУчебный корп
+ ус: №17\nАудитория: 4-15\, 4-17\n\nУчебные матер
+ иалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=20765\n
+ \nЗаметки:
+LOCATION:Уч. корп. №17\, Ауд. 4-15\, 4-17
+STATUS:CONFIRMED
+X-BELGU-FULL-WORK-KIND:Лекция
+X-BELGU-PAIR-NUMBER:2
+X-BELGU-WORK-KIND:лек.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Прикладное программирование
+DTSTART;TZID="UTC+03:00":20270427T120000
+DTEND;TZID="UTC+03:00":20270427T133500
+DTSTAMP:20261224T131207Z
+UID:1d9363ae5ae056a5800accf7@belgu-parser
+DESCRIPTION:Тип занятия: Лекция\nПреподавател
+ ь: доц. Гахова Нина Николаевна\nУчебный к
+ орпус: №15\nАудитория: 3-8\n\nУчебные матери
+ алы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=7981\n\n
+ Заметки:
+LOCATION:Уч. корп. №15\, Ауд. 3-8
+STATUS:CONFIRMED
+X-BELGU-FULL-WORK-KIND:Лекция
+X-BELGU-PAIR-NUMBER:3
+X-BELGU-WORK-KIND:лек.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Экономика
+DTSTART;TZID="UTC+03:00":20270429T140000
+DTEND;TZID="UTC+03:00":20270429T153500
+DTSTAMP:20261224T131207Z
+UID:e2a2fe20fdf09e06ce7698a0@belgu-parser
+DESCRIPTION:Тип занятия: Лекция\nПреподавател
+ ь: доц. Борзенкова Надежда Сергеевна\nУче
+ бный корпус: №15\nАудитория: 5-19\n\nУчебные 
+ материалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?
+ id=5072\n\nЗаметки:
+LOCATION:Уч. корп. №15\, Ауд. 5-19
+STATUS:CONFIRMED
+X-BELGU-FULL-WORK-KIND:Лекция
+X-BELGU-PAIR-NUMBER:4
+X-BELGU-WORK-KIND:лек.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:История России
+DTSTART;TZID="UTC+03:00":20270429T154500
+DTEND;TZID="UTC+03:00":20270429T172000
+DTSTAMP:20261224T131207Z
+UID:af524e773dba0ca86687b71b@belgu-parser
+DESCRIPTION:Тип занятия: Лекция\nПреподавател
+ ь: доц. Руднева Мария Александровна\nУчеб
+ ный корпус: №15\nАудитория: 5-9\n\nУчебные ма
+ териалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=2
+ 0835\n\nЗаметки:
+LOCATION:Уч. корп. №15\, Ауд. 5-9
+STATUS:CONFIRMED
+X-BELGU-FULL-WORK-KIND:Лекция
+X-BELGU-PAIR-NUMBER:5
+X-BELGU-WORK-KIND:лек.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Химия
+DTSTART;TZID="UTC+03:00":20270504T083000
+DTEND;TZID="UTC+03:00":20270504T100500
+DTSTAMP:20261224T131207Z
+UID:831c46fc70a88179cc03c9fb@belgu-parser
+DESCRIPTION:Тип занятия: Лекция\nПреподавател
+ ь: доц. Дудина Софья Николаевна\nУчебный 
+ корпус: №15\nАудитория: 3-8\n\nУчебные матер
+ иалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=12431\n
+ \nЗаметки:
+LOCATION:Уч. корп. №15\, Ауд. 3-8
+STATUS:CONFIRMED
+X-BELGU-FULL-WORK-KIND:Лекция
+X-BELGU-PAIR-NUMBER:1
+X-BELGU-WORK-KIND:лек.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Высшая математика
+DTSTART;TZID="UTC+03:00":20270504T101500
+DTEND;TZID="UTC+03:00":20270504T115000
+DTSTAMP:20261224T131207Z
+UID:dfc01f3b9e0a74bfdd6af79a@belgu-parser
+DESCRIPTION:Тип занятия: Лекция\nПреподавател
+ ь: доц. Ядута Анна Зауровна\nУчебный корп
+ ус: №17\nАудитория: 4-15\, 4-17\n\nУчебные матер
+ иалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=20765\n
+ \nЗаметки:
+LOCATION:Уч. корп. №17\, Ауд. 4-15\, 4-17
+STATUS:CONFIRMED
+X-BELGU-FULL-WORK-KIND:Лекция
+X-BELGU-PAIR-NUMBER:2
+X-BELGU-WORK-KIND:лек.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Прикладное программирование
+DTSTART;TZID="UTC+03:00":20270504T120000
+DTEND;TZID="UTC+03:00":20270504T133500
+DTSTAMP:20261224T131207Z
+UID:ba66034dd5019dfbb50c2a2f@belgu-parser
+DESCRIPTION:Тип занятия: Лекция\nПреподавател
+ ь: доц. Гахова Нина Николаевна\nУчебный к
+ орпус: №15\nАудитория: 3-8\n\nУчебные матери
+ алы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=7981\n\n
+ Заметки:
+LOCATION:Уч. корп. №15\, Ауд. 3-8
+STATUS:CONFIRMED
+X-BELGU-FULL-WORK-KIND:Лекция
+X-BELGU-PAIR-NUMBER:3
+X-BELGU-WORK-KIND:лек.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Философия
+DTSTART;TZID="UTC+03:00":20270506T140000
+DTEND;TZID="UTC+03:00":20270506T153500
+DTSTAMP:20261224T131207Z
+UID:f144d8f7a991cecd940c26b2@belgu-parser
+DESCRIPTION:Тип занятия: Лекция\nПреподавател
+ ь: доц. Новак Маргарита Владимировна\nУче
+ бный корпус: №17\nАудитория: 4-15\, 4-17\n\nУчеб
+ ные материалы:\nВ курс: https://pegas.bsuedu.ru/course/vi
+ ew.php?id=17518\n\nЗаметки:
+LOCATION:Уч. корп. №17\, Ауд. 4-15\, 4-17
+STATUS:CONFIRMED
+X-BELGU-FULL-WORK-KIND:Лекция
+X-BELGU-PAIR-NUMBER:4
+X-BELGU-WORK-KIND:лек.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:История России
+DTSTART;TZID="UTC+03:00":20270506T154500
+DTEND;TZID="UTC+03:00":20270506T172000
+DTSTAMP:20261224T131207Z
+UID:1eeb6540f139c627a0f4e722@belgu-parser
+DESCRIPTION:Тип занятия: Лекция\nПреподавател
+ ь: доц. Руднева Мария Александровна\nУчеб
+ ный корпус: №15\nАудитория: 5-9\n\nУчебные ма
+ териалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?id=2
+ 0835\n\nЗаметки:
+LOCATION:Уч. корп. №15\, Ауд. 5-9
+STATUS:CONFIRMED
+X-BELGU-FULL-WORK-KIND:Лекция
+X-BELGU-PAIR-NUMBER:5
+X-BELGU-WORK-KIND:лек.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Дискретная математика
+DTSTART;TZID="UTC+03:00":20270507T083000
+DTEND;TZID="UTC+03:00":20270507T100500
+DTSTAMP:20261224T131207Z
+UID:d54c7b473429ab721fc09d70@belgu-parser
+DESCRIPTION:Тип занятия: Лекция\nПреподавател
+ ь: доц. Резниченко Татьяна Алексеевна\nУч
+ ебный корпус: №15\nАудитория: 5-31\n\nУчебные
+  материалы:\nЭУМКД №1: https://pegas.bsuedu.ru/course/view
+ .php?id=17664\nЭУМКД №2: https://pegas.bsuedu.ru/course/view.php?id
+ =6748\n\nЗаметки:
+LOCATION:Уч. корп. №15\, Ауд. 5-31
+STATUS:CONFIRMED
+X-BELGU-FULL-WORK-KIND:Лекция
+X-BELGU-PAIR-NUMBER:1
+X-BELGU-WORK-KIND:лек.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Системный анализ
+DTSTART;TZID="UTC+03:00":20270508T154500
+DTEND;TZID="UTC+03:00":20270508T172000
+DTSTAMP:20261224T131207Z
+UID:516fd8965bfdfc50c7f44c51@belgu-parser
+DESCRIPTION:Тип занятия: Лекция\nПреподавател
+ ь: доц. Петина Мария Александровна\n\nУчеб
+ ные материалы:\nВ курс: https://pegas.bsuedu.ru/course/vi
+ ew.php?id=1300\n\nЗаметки:
 LOCATION:Онлайн
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лекция

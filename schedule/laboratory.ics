@@ -8,269 +8,15 @@ X-WR-CALNAME:БелГУ - Лабораторные
 X-WR-TIMEZONE:Europe/Moscow
 BEGIN:VEVENT
 SUMMARY:Теоретические основы кибернетики
-DTSTART;TZID="UTC+03:00":20261208T140000
-DTEND;TZID="UTC+03:00":20261208T153500
-DTSTAMP:20261211T085115Z
-UID:63a753e161ba00536f6d3fba@belgu-parser
-DESCRIPTION:Тип занятия: Лабораторная\nПодгру
- ппа: 1 п/г\nПреподаватель: доц. Мигаль Лари
- са Владимировна\nУчебный корпус: №15\nАуд
- итория: 2-20 (1)\n\nУчебные материалы:\nВ курс:
-  https://pegas.bsu.edu.ru/course/view.php?id=7864\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 2-20 (1)
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лабораторная
-X-BELGU-PAIR-NUMBER:4
-X-BELGU-SUBGROUP:1 п/г
-X-BELGU-WORK-KIND:лаб.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Введение в специальность
-DTSTART;TZID="UTC+03:00":20261208T140000
-DTEND;TZID="UTC+03:00":20261208T153500
-DTSTAMP:20261211T085115Z
-UID:e03109fffc5fdd63c3393a16@belgu-parser
-DESCRIPTION:Тип занятия: Лабораторная\nПодгру
- ппа: 2 п/г\nПреподаватель: ст.преп. Гурьяно
- ва Ирина Владимировна\nУчебный корпус: №
- 15\nАудитория: 2-20 (2)\n\nУчебные материалы:\nВ
-  курс: https://pegas.bsu.edu.ru/course/view.php?id=5115\n\nЗамет
- ки:
-LOCATION:Уч. корп. №15\, Ауд. 2-20 (2)
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лабораторная
-X-BELGU-PAIR-NUMBER:4
-X-BELGU-SUBGROUP:2 п/г
-X-BELGU-WORK-KIND:лаб.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Введение в специальность
-DTSTART;TZID="UTC+03:00":20261208T154500
-DTEND;TZID="UTC+03:00":20261208T172000
-DTSTAMP:20261211T085115Z
-UID:92ef30b0f654bc2d35055393@belgu-parser
-DESCRIPTION:Тип занятия: Лабораторная\nПодгру
- ппа: 1 п/г\nПреподаватель: доц. Петина Мари
- я Александровна\nУчебный корпус: №15\nАуд
- итория: 2-20 (2)\n\nУчебные материалы:\nВ курс:
-  https://pegas.bsu.edu.ru/course/view.php?id=5115\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 2-20 (2)
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лабораторная
-X-BELGU-PAIR-NUMBER:5
-X-BELGU-SUBGROUP:1 п/г
-X-BELGU-WORK-KIND:лаб.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Теоретические основы кибернетики
-DTSTART;TZID="UTC+03:00":20261208T154500
-DTEND;TZID="UTC+03:00":20261208T172000
-DTSTAMP:20261211T085115Z
-UID:fc3a0f5b40da66bf1ecfbe1d@belgu-parser
-DESCRIPTION:Тип занятия: Лабораторная\nПодгру
- ппа: 2 п/г\nПреподаватель: доц. Мигаль Лари
- са Владимировна\nУчебный корпус: №15\nАуд
- итория: 2-20 (1)\n\nУчебные материалы:\nВ курс:
-  https://pegas.bsu.edu.ru/course/view.php?id=7864\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 2-20 (1)
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лабораторная
-X-BELGU-PAIR-NUMBER:5
-X-BELGU-SUBGROUP:2 п/г
-X-BELGU-WORK-KIND:лаб.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Физика
-DTSTART;TZID="UTC+03:00":20261210T101500
-DTEND;TZID="UTC+03:00":20261210T115000
-DTSTAMP:20261211T085115Z
-UID:7440da64e87ac1ec18252bd7@belgu-parser
-DESCRIPTION:Тип занятия: Лабораторная\nПодгру
- ппа: 1 п/г\nПреподаватель: ст.преп. Бардако
- ва Ирина Николаевна\nУчебный корпус: №12\n
- Аудитория: 7-3 \n\nУчебные материалы:\nВ кур
- с: https://pegas.bsu.edu.ru/course/view.php?id=7657\n\nЗаметки:
-LOCATION:Уч. корп. №12\, Ауд. 7-3 
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лабораторная
-X-BELGU-PAIR-NUMBER:2
-X-BELGU-SUBGROUP:1 п/г
-X-BELGU-WORK-KIND:лаб.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Прикладное программирование
-DTSTART;TZID="UTC+03:00":20261210T120000
-DTEND;TZID="UTC+03:00":20261210T133500
-DTSTAMP:20261211T085115Z
-UID:4f270cdb43092b25abb3c3ab@belgu-parser
-DESCRIPTION:Тип занятия: Лабораторная\nПодгру
- ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
-  Николаевна\nУчебный корпус: №15\nАудитор
- ия: 5-32-1\n\nУчебные материалы:\nВ курс: https://p
- egas.bsu.edu.ru/course/view.php?id=7981\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 5-32-1
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лабораторная
-X-BELGU-PAIR-NUMBER:3
-X-BELGU-SUBGROUP:1 п/г
-X-BELGU-WORK-KIND:лаб.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Прикладное программирование
-DTSTART;TZID="UTC+03:00":20261210T120000
-DTEND;TZID="UTC+03:00":20261210T133500
-DTSTAMP:20261211T085115Z
-UID:81eace6582b79abf11cf4895@belgu-parser
-DESCRIPTION:Тип занятия: Лабораторная\nПодгру
- ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
- нко Олег Сергеевич\nУчебный корпус: №15\nА
- удитория: 5-32-2\n\nУчебные материалы:\nВ кур
- с: https://pegas.bsu.edu.ru/course/view.php?id=7981\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 5-32-2
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лабораторная
-X-BELGU-PAIR-NUMBER:3
-X-BELGU-SUBGROUP:2 п/г
-X-BELGU-WORK-KIND:лаб.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Теоретические основы кибернетики
-DTSTART;TZID="UTC+03:00":20261215T140000
-DTEND;TZID="UTC+03:00":20261215T153500
-DTSTAMP:20261211T085115Z
-UID:b410d17a687ab08b0f67a167@belgu-parser
-DESCRIPTION:Тип занятия: Лабораторная\nПодгру
- ппа: 1 п/г\nПреподаватель: доц. Мигаль Лари
- са Владимировна\nУчебный корпус: №15\nАуд
- итория: 2-20 (1)\n\nУчебные материалы:\nВ курс:
-  https://pegas.bsu.edu.ru/course/view.php?id=7864\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 2-20 (1)
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лабораторная
-X-BELGU-PAIR-NUMBER:4
-X-BELGU-SUBGROUP:1 п/г
-X-BELGU-WORK-KIND:лаб.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Введение в специальность
-DTSTART;TZID="UTC+03:00":20261215T140000
-DTEND;TZID="UTC+03:00":20261215T153500
-DTSTAMP:20261211T085115Z
-UID:ef211ce8e46c88af5dab05c3@belgu-parser
-DESCRIPTION:Тип занятия: Лабораторная\nПодгру
- ппа: 2 п/г\nПреподаватель: ст.преп. Гурьяно
- ва Ирина Владимировна\nУчебный корпус: №
- 15\nАудитория: 2-20 (2)\n\nУчебные материалы:\nВ
-  курс: https://pegas.bsu.edu.ru/course/view.php?id=5115\n\nЗамет
- ки:
-LOCATION:Уч. корп. №15\, Ауд. 2-20 (2)
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лабораторная
-X-BELGU-PAIR-NUMBER:4
-X-BELGU-SUBGROUP:2 п/г
-X-BELGU-WORK-KIND:лаб.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Введение в специальность
-DTSTART;TZID="UTC+03:00":20261215T154500
-DTEND;TZID="UTC+03:00":20261215T172000
-DTSTAMP:20261211T085115Z
-UID:83c446b10f21c99b94f81930@belgu-parser
-DESCRIPTION:Тип занятия: Лабораторная\nПодгру
- ппа: 1 п/г\nПреподаватель: доц. Петина Мари
- я Александровна\nУчебный корпус: №15\nАуд
- итория: 2-20 (2)\n\nУчебные материалы:\nВ курс:
-  https://pegas.bsu.edu.ru/course/view.php?id=5115\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 2-20 (2)
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лабораторная
-X-BELGU-PAIR-NUMBER:5
-X-BELGU-SUBGROUP:1 п/г
-X-BELGU-WORK-KIND:лаб.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Теоретические основы кибернетики
-DTSTART;TZID="UTC+03:00":20261215T154500
-DTEND;TZID="UTC+03:00":20261215T172000
-DTSTAMP:20261211T085115Z
-UID:8feb2457df0a291651ea1d63@belgu-parser
-DESCRIPTION:Тип занятия: Лабораторная\nПодгру
- ппа: 2 п/г\nПреподаватель: доц. Мигаль Лари
- са Владимировна\nУчебный корпус: №15\nАуд
- итория: 2-20 (1)\n\nУчебные материалы:\nВ курс:
-  https://pegas.bsu.edu.ru/course/view.php?id=7864\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 2-20 (1)
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лабораторная
-X-BELGU-PAIR-NUMBER:5
-X-BELGU-SUBGROUP:2 п/г
-X-BELGU-WORK-KIND:лаб.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Прикладное программирование
-DTSTART;TZID="UTC+03:00":20261217T120000
-DTEND;TZID="UTC+03:00":20261217T133500
-DTSTAMP:20261211T085115Z
-UID:4bc6159ee046910e1824bf27@belgu-parser
-DESCRIPTION:Тип занятия: Лабораторная\nПодгру
- ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
-  Николаевна\nУчебный корпус: №15\nАудитор
- ия: 5-32-1\n\nУчебные материалы:\nВ курс: https://p
- egas.bsu.edu.ru/course/view.php?id=7981\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 5-32-1
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лабораторная
-X-BELGU-PAIR-NUMBER:3
-X-BELGU-SUBGROUP:1 п/г
-X-BELGU-WORK-KIND:лаб.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Прикладное программирование
-DTSTART;TZID="UTC+03:00":20261217T120000
-DTEND;TZID="UTC+03:00":20261217T133500
-DTSTAMP:20261211T085115Z
-UID:be473f9794d460bb07e247e5@belgu-parser
-DESCRIPTION:Тип занятия: Лабораторная\nПодгру
- ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
- нко Олег Сергеевич\nУчебный корпус: №15\nА
- удитория: 5-32-2\n\nУчебные материалы:\nВ кур
- с: https://pegas.bsu.edu.ru/course/view.php?id=7981\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 5-32-2
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лабораторная
-X-BELGU-PAIR-NUMBER:3
-X-BELGU-SUBGROUP:2 п/г
-X-BELGU-WORK-KIND:лаб.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Физика
-DTSTART;TZID="UTC+03:00":20261218T140000
-DTEND;TZID="UTC+03:00":20261218T153500
-DTSTAMP:20261211T085115Z
-UID:82757cd0b61bdb43b19b3bb6@belgu-parser
-DESCRIPTION:Тип занятия: Лабораторная\nПодгру
- ппа: 2 п/г\nПреподаватель: ст.преп. Бардако
- ва Ирина Николаевна\nУчебный корпус: №12\n
- Аудитория: 7-6\n\nУчебные материалы:\nВ курс
- : https://pegas.bsu.edu.ru/course/view.php?id=7657\n\nЗаметки:
-LOCATION:Уч. корп. №12\, Ауд. 7-6
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лабораторная
-X-BELGU-PAIR-NUMBER:4
-X-BELGU-SUBGROUP:2 п/г
-X-BELGU-WORK-KIND:лаб.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Теоретические основы кибернетики
 DTSTART;TZID="UTC+03:00":20261222T140000
 DTEND;TZID="UTC+03:00":20261222T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:6326249434309f52f4c75387@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Мигаль Лари
  са Владимировна\nУчебный корпус: №15\nАуд
  итория: 2-20 (1)\n\nУчебные материалы:\nВ курс:
-  https://pegas.bsu.edu.ru/course/view.php?id=7864\n\nЗаметки:
+  https://pegas.bsuedu.ru/course/view.php?id=7864\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 2-20 (1)
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -282,13 +28,13 @@ BEGIN:VEVENT
 SUMMARY:Теоретические основы кибернетики
 DTSTART;TZID="UTC+03:00":20261222T154500
 DTEND;TZID="UTC+03:00":20261222T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:9629be1bc0aa8ae026d85202@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Мигаль Лари
  са Владимировна\nУчебный корпус: №15\nАуд
  итория: 2-20 (1)\n\nУчебные материалы:\nВ курс:
-  https://pegas.bsu.edu.ru/course/view.php?id=7864\n\nЗаметки:
+  https://pegas.bsuedu.ru/course/view.php?id=7864\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 2-20 (1)
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -300,14 +46,14 @@ BEGIN:VEVENT
 SUMMARY:Физика
 DTSTART;TZID="UTC+03:00":20261224T101500
 DTEND;TZID="UTC+03:00":20261224T115000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:0218167e8fd0f6a124e518c9@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: ст.преп. Бардако
  ва Ирина Николаевна\nУчебный корпус: №12\n
- Аудитория: 7-3 \n\nУчебные материалы:\nВ кур
- с: https://pegas.bsu.edu.ru/course/view.php?id=7657\n\nЗаметки:
-LOCATION:Уч. корп. №12\, Ауд. 7-3 
+ Аудитория: 7-3\n\nУчебные материалы:\nВ курс
+ : https://pegas.bsuedu.ru/course/view.php?id=7657\n\nЗаметки:
+LOCATION:Уч. корп. №12\, Ауд. 7-3
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
 X-BELGU-PAIR-NUMBER:2
@@ -318,31 +64,13 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20261224T120000
 DTEND;TZID="UTC+03:00":20261224T133500
-DTSTAMP:20261211T085115Z
-UID:d6830140292afdbbd70e7bee@belgu-parser
-DESCRIPTION:Тип занятия: Лабораторная\nПодгру
- ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
-  Николаевна\nУчебный корпус: №15\nАудитор
- ия: 5-32-1\n\nУчебные материалы:\nВ курс: https://p
- egas.bsu.edu.ru/course/view.php?id=7981\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 5-32-1
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лабораторная
-X-BELGU-PAIR-NUMBER:3
-X-BELGU-SUBGROUP:1 п/г
-X-BELGU-WORK-KIND:лаб.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Прикладное программирование
-DTSTART;TZID="UTC+03:00":20261224T120000
-DTEND;TZID="UTC+03:00":20261224T133500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:fcd5ff8a500b4fe16c38e284@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
  нко Олег Сергеевич\nУчебный корпус: №15\nА
  удитория: 5-32-2\n\nУчебные материалы:\nВ кур
- с: https://pegas.bsu.edu.ru/course/view.php?id=7981\n\nЗаметки:
+ с: https://pegas.bsuedu.ru/course/view.php?id=7981\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-32-2
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -351,16 +79,34 @@ X-BELGU-SUBGROUP:2 п/г
 X-BELGU-WORK-KIND:лаб.
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Прикладное программирование
+DTSTART;TZID="UTC+03:00":20261224T120000
+DTEND;TZID="UTC+03:00":20261224T133500
+DTSTAMP:20261224T131207Z
+UID:d6830140292afdbbd70e7bee@belgu-parser
+DESCRIPTION:Тип занятия: Лабораторная\nПодгру
+ ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
+  Николаевна\nУчебный корпус: №15\nАудитор
+ ия: 5-32-1\n\nУчебные материалы:\nВ курс: https://p
+ egas.bsuedu.ru/course/view.php?id=7981\n\nЗаметки:
+LOCATION:Уч. корп. №15\, Ауд. 5-32-1
+STATUS:CONFIRMED
+X-BELGU-FULL-WORK-KIND:Лабораторная
+X-BELGU-PAIR-NUMBER:3
+X-BELGU-SUBGROUP:1 п/г
+X-BELGU-WORK-KIND:лаб.
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Теоретические основы кибернетики
 DTSTART;TZID="UTC+03:00":20261225T120000
 DTEND;TZID="UTC+03:00":20261225T133500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:42cba8717130e1d42c1ae636@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Мигаль Лари
  са Владимировна\nУчебный корпус: №15\nАуд
  итория: 2-20 (1)\n\nУчебные материалы:\nВ курс:
-  https://pegas.bsu.edu.ru/course/view.php?id=7864\n\nЗаметки:
+  https://pegas.bsuedu.ru/course/view.php?id=7864\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 2-20 (1)
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -372,13 +118,13 @@ BEGIN:VEVENT
 SUMMARY:Теоретические основы кибернетики
 DTSTART;TZID="UTC+03:00":20261225T154500
 DTEND;TZID="UTC+03:00":20261225T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:4b14203913f5c12c831df117@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: доц. Мигаль Лари
  са Владимировна\nУчебный корпус: №15\nАуд
  итория: 2-20 (1)\n\nУчебные материалы:\nВ курс:
-  https://pegas.bsu.edu.ru/course/view.php?id=7864\n\nЗаметки:
+  https://pegas.bsuedu.ru/course/view.php?id=7864\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 2-20 (1)
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -390,13 +136,13 @@ BEGIN:VEVENT
 SUMMARY:Теоретические основы кибернетики
 DTSTART;TZID="UTC+03:00":20270111T154500
 DTEND;TZID="UTC+03:00":20270111T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:7a38664d98816d23e8e0f8bf@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: доц. Мигаль Лари
  са Владимировна\nУчебный корпус: №15\nАуд
  итория: 2-20 (1)\n\nУчебные материалы:\nВ курс:
-  https://pegas.bsu.edu.ru/course/view.php?id=7864\n\nЗаметки:
+  https://pegas.bsuedu.ru/course/view.php?id=7864\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 2-20 (1)
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -408,13 +154,13 @@ BEGIN:VEVENT
 SUMMARY:Теоретические основы кибернетики
 DTSTART;TZID="UTC+03:00":20270114T083000
 DTEND;TZID="UTC+03:00":20270114T100500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:d56b66699ba959332d459687@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: доц. Мигаль Лари
  са Владимировна\nУчебный корпус: №15\nАуд
  итория: 2-20 (1)\n\nУчебные материалы:\nВ курс:
-  https://pegas.bsu.edu.ru/course/view.php?id=7864\n\nЗаметки:
+  https://pegas.bsuedu.ru/course/view.php?id=7864\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 2-20 (1)
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -426,49 +172,49 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270114T120000
 DTEND;TZID="UTC+03:00":20270114T133500
-DTSTAMP:20261211T085115Z
-UID:f942dedd5bffcf0646f5ee88@belgu-parser
+DTSTAMP:20261224T131207Z
+UID:77b0bbde24f8d40ce6ec1065@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
- ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
-  Николаевна\nУчебный корпус: №15\nАудитор
- ия: 5-32-1\n\nУчебные материалы:\nВ курс: https://p
- egas.bsu.edu.ru/course/view.php?id=7981\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 5-32-1
+ ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
+ нко Олег Сергеевич\nУчебный корпус: №15\nА
+ удитория: 5-32-2\n\nУчебные материалы:\nВ кур
+ с: https://pegas.bsuedu.ru/course/view.php?id=7981\n\nЗаметки:
+LOCATION:Уч. корп. №15\, Ауд. 5-32-2
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
 X-BELGU-PAIR-NUMBER:3
-X-BELGU-SUBGROUP:1 п/г
+X-BELGU-SUBGROUP:2 п/г
 X-BELGU-WORK-KIND:лаб.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270114T120000
 DTEND;TZID="UTC+03:00":20270114T133500
-DTSTAMP:20261211T085115Z
-UID:77b0bbde24f8d40ce6ec1065@belgu-parser
+DTSTAMP:20261224T131207Z
+UID:f942dedd5bffcf0646f5ee88@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
- ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
- нко Олег Сергеевич\nУчебный корпус: №15\nА
- удитория: 5-32-2\n\nУчебные материалы:\nВ кур
- с: https://pegas.bsu.edu.ru/course/view.php?id=7981\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 5-32-2
+ ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
+  Николаевна\nУчебный корпус: №15\nАудитор
+ ия: 5-32-1\n\nУчебные материалы:\nВ курс: https://p
+ egas.bsuedu.ru/course/view.php?id=7981\n\nЗаметки:
+LOCATION:Уч. корп. №15\, Ауд. 5-32-1
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
 X-BELGU-PAIR-NUMBER:3
-X-BELGU-SUBGROUP:2 п/г
+X-BELGU-SUBGROUP:1 п/г
 X-BELGU-WORK-KIND:лаб.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Химия
 DTSTART;TZID="UTC+03:00":20270208T140000
 DTEND;TZID="UTC+03:00":20270208T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:a4c2bbd16a2b249d274b9500@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПрепод
  аватель: доц. Дудина Софья Николаевна\nУч
  ебный корпус: №13\nАудитория: 6-5\n\nУчебные 
- материалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php
- ?id=12431\n\nЗаметки:
+ материалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?
+ id=12431\n\nЗаметки:
 LOCATION:Уч. корп. №13\, Ауд. 6-5
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -479,13 +225,12 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270208T154500
 DTEND;TZID="UTC+03:00":20270208T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:999d6dda6f18154fd6d2c5b4@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Петина Мари
  я Александровна\n\nУчебные материалы:\nВ к
- урс: https://pegas.bsu.edu.ru/course/view.php?id=1300\n\nЗаметки
- :
+ урс: https://pegas.bsuedu.ru/course/view.php?id=1300\n\nЗаметки:
 LOCATION:Онлайн
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -497,12 +242,12 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270208T154500
 DTEND;TZID="UTC+03:00":20270208T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:c07d4e760bd8af041462ac0e@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: доц. Явурик Ольг
  а Васильевна\n\nУчебные материалы:\nВ курс
- : https://pegas.bsu.edu.ru/course/view.php?id=1300\n\nЗаметки:
+ : https://pegas.bsuedu.ru/course/view.php?id=1300\n\nЗаметки:
 LOCATION:Онлайн
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -514,31 +259,13 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270209T140000
 DTEND;TZID="UTC+03:00":20270209T153500
-DTSTAMP:20261211T085115Z
-UID:80ac6340a4b8572041dce241@belgu-parser
-DESCRIPTION:Тип занятия: Лабораторная\nПодгру
- ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
-  Николаевна\nУчебный корпус: №15\nАудитор
- ия: 5-32-1\n\nУчебные материалы:\nВ курс: https://p
- egas.bsu.edu.ru/course/view.php?id=7981\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 5-32-1
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лабораторная
-X-BELGU-PAIR-NUMBER:4
-X-BELGU-SUBGROUP:1 п/г
-X-BELGU-WORK-KIND:лаб.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Прикладное программирование
-DTSTART;TZID="UTC+03:00":20270209T140000
-DTEND;TZID="UTC+03:00":20270209T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:d896feedfe5097184823082a@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
  нко Олег Сергеевич\nУчебный корпус: №15\nА
  удитория: 5-32-2\n\nУчебные материалы:\nВ кур
- с: https://pegas.bsu.edu.ru/course/view.php?id=7981\n\nЗаметки:
+ с: https://pegas.bsuedu.ru/course/view.php?id=7981\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-32-2
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -547,16 +274,34 @@ X-BELGU-SUBGROUP:2 п/г
 X-BELGU-WORK-KIND:лаб.
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Прикладное программирование
+DTSTART;TZID="UTC+03:00":20270209T140000
+DTEND;TZID="UTC+03:00":20270209T153500
+DTSTAMP:20261224T131207Z
+UID:80ac6340a4b8572041dce241@belgu-parser
+DESCRIPTION:Тип занятия: Лабораторная\nПодгру
+ ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
+  Николаевна\nУчебный корпус: №15\nАудитор
+ ия: 5-32-1\n\nУчебные материалы:\nВ курс: https://p
+ egas.bsuedu.ru/course/view.php?id=7981\n\nЗаметки:
+LOCATION:Уч. корп. №15\, Ауд. 5-32-1
+STATUS:CONFIRMED
+X-BELGU-FULL-WORK-KIND:Лабораторная
+X-BELGU-PAIR-NUMBER:4
+X-BELGU-SUBGROUP:1 п/г
+X-BELGU-WORK-KIND:лаб.
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270215T140000
 DTEND;TZID="UTC+03:00":20270215T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:68c9cfb990b2a390c72ab2f6@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Петина Мари
  я Александровна\nУчебный корпус: №15\nАуд
  итория: 4-7-1\n\nУчебные материалы:\nВ курс: ht
- tps://pegas.bsu.edu.ru/course/view.php?id=1300\n\nЗаметки:
+ tps://pegas.bsuedu.ru/course/view.php?id=1300\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 4-7-1
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -568,13 +313,13 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270215T140000
 DTEND;TZID="UTC+03:00":20270215T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:4ede32f39295e72aa7b95ce2@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: доц. Явурик Ольг
  а Васильевна\nУчебный корпус: №15\nАудито
  рия: 4-7-2\n\nУчебные материалы:\nВ курс: https://
- pegas.bsu.edu.ru/course/view.php?id=1300\n\nЗаметки:
+ pegas.bsuedu.ru/course/view.php?id=1300\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 4-7-2
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -586,49 +331,49 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270216T140000
 DTEND;TZID="UTC+03:00":20270216T153500
-DTSTAMP:20261211T085115Z
-UID:0f11ab3905d1b1ddba250993@belgu-parser
+DTSTAMP:20261224T131207Z
+UID:049e351f76b6ad7dec8b16ef@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
- ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
-  Николаевна\nУчебный корпус: №15\nАудитор
- ия: 5-32-1\n\nУчебные материалы:\nВ курс: https://p
- egas.bsu.edu.ru/course/view.php?id=7981\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 5-32-1
+ ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
+ нко Олег Сергеевич\nУчебный корпус: №15\nА
+ удитория: 5-32-2\n\nУчебные материалы:\nВ кур
+ с: https://pegas.bsuedu.ru/course/view.php?id=7981\n\nЗаметки:
+LOCATION:Уч. корп. №15\, Ауд. 5-32-2
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
 X-BELGU-PAIR-NUMBER:4
-X-BELGU-SUBGROUP:1 п/г
+X-BELGU-SUBGROUP:2 п/г
 X-BELGU-WORK-KIND:лаб.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270216T140000
 DTEND;TZID="UTC+03:00":20270216T153500
-DTSTAMP:20261211T085115Z
-UID:049e351f76b6ad7dec8b16ef@belgu-parser
+DTSTAMP:20261224T131207Z
+UID:0f11ab3905d1b1ddba250993@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
- ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
- нко Олег Сергеевич\nУчебный корпус: №15\nА
- удитория: 5-32-2\n\nУчебные материалы:\nВ кур
- с: https://pegas.bsu.edu.ru/course/view.php?id=7981\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 5-32-2
+ ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
+  Николаевна\nУчебный корпус: №15\nАудитор
+ ия: 5-32-1\n\nУчебные материалы:\nВ курс: https://p
+ egas.bsuedu.ru/course/view.php?id=7981\n\nЗаметки:
+LOCATION:Уч. корп. №15\, Ауд. 5-32-1
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
 X-BELGU-PAIR-NUMBER:4
-X-BELGU-SUBGROUP:2 п/г
+X-BELGU-SUBGROUP:1 п/г
 X-BELGU-WORK-KIND:лаб.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Химия
 DTSTART;TZID="UTC+03:00":20270222T140000
 DTEND;TZID="UTC+03:00":20270222T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:42381309e585e5d33dca1cf7@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПрепод
  аватель: доц. Дудина Софья Николаевна\nУч
  ебный корпус: №13\nАудитория: 6-5\n\nУчебные 
- материалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php
- ?id=12431\n\nЗаметки:
+ материалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?
+ id=12431\n\nЗаметки:
 LOCATION:Уч. корп. №13\, Ауд. 6-5
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -639,13 +384,12 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270222T154500
 DTEND;TZID="UTC+03:00":20270222T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:118db8cfaa531b86c8002b9a@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Петина Мари
  я Александровна\n\nУчебные материалы:\nВ к
- урс: https://pegas.bsu.edu.ru/course/view.php?id=1300\n\nЗаметки
- :
+ урс: https://pegas.bsuedu.ru/course/view.php?id=1300\n\nЗаметки:
 LOCATION:Онлайн
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -657,12 +401,12 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270222T154500
 DTEND;TZID="UTC+03:00":20270222T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:53821489688690fbdc86b2f9@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: доц. Явурик Ольг
  а Васильевна\n\nУчебные материалы:\nВ курс
- : https://pegas.bsu.edu.ru/course/view.php?id=1300\n\nЗаметки:
+ : https://pegas.bsuedu.ru/course/view.php?id=1300\n\nЗаметки:
 LOCATION:Онлайн
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -674,13 +418,13 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270301T140000
 DTEND;TZID="UTC+03:00":20270301T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:3c32b565569a02c34fe117a9@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Петина Мари
  я Александровна\nУчебный корпус: №15\nАуд
  итория: 4-7-1\n\nУчебные материалы:\nВ курс: ht
- tps://pegas.bsu.edu.ru/course/view.php?id=1300\n\nЗаметки:
+ tps://pegas.bsuedu.ru/course/view.php?id=1300\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 4-7-1
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -692,13 +436,13 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270301T140000
 DTEND;TZID="UTC+03:00":20270301T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:4c4590ce3afe550632a5a00d@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: доц. Явурик Ольг
  а Васильевна\nУчебный корпус: №15\nАудито
  рия: 4-7-2\n\nУчебные материалы:\nВ курс: https://
- pegas.bsu.edu.ru/course/view.php?id=1300\n\nЗаметки:
+ pegas.bsuedu.ru/course/view.php?id=1300\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 4-7-2
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -710,49 +454,31 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270302T140000
 DTEND;TZID="UTC+03:00":20270302T153500
-DTSTAMP:20261211T085115Z
-UID:5ef6a2348597518f78a16497@belgu-parser
+DTSTAMP:20261224T131207Z
+UID:7f53b4bb9da890efe6c6eee5@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
- ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
-  Николаевна\nУчебный корпус: №15\nАудитор
- ия: 5-32-1\n\nУчебные материалы:\nВ курс: https://p
- egas.bsu.edu.ru/course/view.php?id=7981\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 5-32-1
+ ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
+ нко Олег Сергеевич\nУчебный корпус: №15\nА
+ удитория: 5-32-2\n\nУчебные материалы:\nВ кур
+ с: https://pegas.bsuedu.ru/course/view.php?id=7981\n\nЗаметки:
+LOCATION:Уч. корп. №15\, Ауд. 5-32-2
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
 X-BELGU-PAIR-NUMBER:4
-X-BELGU-SUBGROUP:1 п/г
+X-BELGU-SUBGROUP:2 п/г
 X-BELGU-WORK-KIND:лаб.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270302T140000
 DTEND;TZID="UTC+03:00":20270302T153500
-DTSTAMP:20261211T085115Z
-UID:7f53b4bb9da890efe6c6eee5@belgu-parser
-DESCRIPTION:Тип занятия: Лабораторная\nПодгру
- ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
- нко Олег Сергеевич\nУчебный корпус: №15\nА
- удитория: 5-32-2\n\nУчебные материалы:\nВ кур
- с: https://pegas.bsu.edu.ru/course/view.php?id=7981\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 5-32-2
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лабораторная
-X-BELGU-PAIR-NUMBER:4
-X-BELGU-SUBGROUP:2 п/г
-X-BELGU-WORK-KIND:лаб.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Прикладное программирование
-DTSTART;TZID="UTC+03:00":20270309T140000
-DTEND;TZID="UTC+03:00":20270309T153500
-DTSTAMP:20261211T085115Z
-UID:7b826b63ca04e48dadaabec6@belgu-parser
+DTSTAMP:20261224T131207Z
+UID:5ef6a2348597518f78a16497@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
   Николаевна\nУчебный корпус: №15\nАудитор
  ия: 5-32-1\n\nУчебные материалы:\nВ курс: https://p
- egas.bsu.edu.ru/course/view.php?id=7981\n\nЗаметки:
+ egas.bsuedu.ru/course/view.php?id=7981\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-32-1
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -764,13 +490,13 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270309T140000
 DTEND;TZID="UTC+03:00":20270309T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:c67c0a375c726e621f3728ee@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
  нко Олег Сергеевич\nУчебный корпус: №15\nА
  удитория: 5-32-2\n\nУчебные материалы:\nВ кур
- с: https://pegas.bsu.edu.ru/course/view.php?id=7981\n\nЗаметки:
+ с: https://pegas.bsuedu.ru/course/view.php?id=7981\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-32-2
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -779,16 +505,34 @@ X-BELGU-SUBGROUP:2 п/г
 X-BELGU-WORK-KIND:лаб.
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Прикладное программирование
+DTSTART;TZID="UTC+03:00":20270309T140000
+DTEND;TZID="UTC+03:00":20270309T153500
+DTSTAMP:20261224T131207Z
+UID:7b826b63ca04e48dadaabec6@belgu-parser
+DESCRIPTION:Тип занятия: Лабораторная\nПодгру
+ ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
+  Николаевна\nУчебный корпус: №15\nАудитор
+ ия: 5-32-1\n\nУчебные материалы:\nВ курс: https://p
+ egas.bsuedu.ru/course/view.php?id=7981\n\nЗаметки:
+LOCATION:Уч. корп. №15\, Ауд. 5-32-1
+STATUS:CONFIRMED
+X-BELGU-FULL-WORK-KIND:Лабораторная
+X-BELGU-PAIR-NUMBER:4
+X-BELGU-SUBGROUP:1 п/г
+X-BELGU-WORK-KIND:лаб.
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270315T140000
 DTEND;TZID="UTC+03:00":20270315T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:940e8e6114013ff6c08fffc3@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Петина Мари
  я Александровна\nУчебный корпус: №15\nАуд
  итория: 4-7-1\n\nУчебные материалы:\nВ курс: ht
- tps://pegas.bsu.edu.ru/course/view.php?id=1300\n\nЗаметки:
+ tps://pegas.bsuedu.ru/course/view.php?id=1300\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 4-7-1
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -800,13 +544,13 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270315T140000
 DTEND;TZID="UTC+03:00":20270315T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:1537d8ee021d02b482ccab0b@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: доц. Явурик Ольг
  а Васильевна\nУчебный корпус: №15\nАудито
  рия: 4-7-2\n\nУчебные материалы:\nВ курс: https://
- pegas.bsu.edu.ru/course/view.php?id=1300\n\nЗаметки:
+ pegas.bsuedu.ru/course/view.php?id=1300\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 4-7-2
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -818,49 +562,49 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270316T140000
 DTEND;TZID="UTC+03:00":20270316T153500
-DTSTAMP:20261211T085115Z
-UID:97c284672b1c2aec1b076430@belgu-parser
+DTSTAMP:20261224T131207Z
+UID:efc9e3a8469cb48520dc3477@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
- ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
-  Николаевна\nУчебный корпус: №15\nАудитор
- ия: 5-32-1\n\nУчебные материалы:\nВ курс: https://p
- egas.bsu.edu.ru/course/view.php?id=7981\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 5-32-1
+ ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
+ нко Олег Сергеевич\nУчебный корпус: №15\nА
+ удитория: 5-32-2\n\nУчебные материалы:\nВ кур
+ с: https://pegas.bsuedu.ru/course/view.php?id=7981\n\nЗаметки:
+LOCATION:Уч. корп. №15\, Ауд. 5-32-2
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
 X-BELGU-PAIR-NUMBER:4
-X-BELGU-SUBGROUP:1 п/г
+X-BELGU-SUBGROUP:2 п/г
 X-BELGU-WORK-KIND:лаб.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270316T140000
 DTEND;TZID="UTC+03:00":20270316T153500
-DTSTAMP:20261211T085115Z
-UID:efc9e3a8469cb48520dc3477@belgu-parser
+DTSTAMP:20261224T131207Z
+UID:97c284672b1c2aec1b076430@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
- ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
- нко Олег Сергеевич\nУчебный корпус: №15\nА
- удитория: 5-32-2\n\nУчебные материалы:\nВ кур
- с: https://pegas.bsu.edu.ru/course/view.php?id=7981\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 5-32-2
+ ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
+  Николаевна\nУчебный корпус: №15\nАудитор
+ ия: 5-32-1\n\nУчебные материалы:\nВ курс: https://p
+ egas.bsuedu.ru/course/view.php?id=7981\n\nЗаметки:
+LOCATION:Уч. корп. №15\, Ауд. 5-32-1
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
 X-BELGU-PAIR-NUMBER:4
-X-BELGU-SUBGROUP:2 п/г
+X-BELGU-SUBGROUP:1 п/г
 X-BELGU-WORK-KIND:лаб.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Химия
 DTSTART;TZID="UTC+03:00":20270322T140000
 DTEND;TZID="UTC+03:00":20270322T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:0a5365f246d948e32dc5ca0a@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПрепод
  аватель: доц. Дудина Софья Николаевна\nУч
  ебный корпус: №13\nАудитория: 6-5\n\nУчебные 
- материалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php
- ?id=12431\n\nЗаметки:
+ материалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?
+ id=12431\n\nЗаметки:
 LOCATION:Уч. корп. №13\, Ауд. 6-5
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -871,13 +615,12 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270322T154500
 DTEND;TZID="UTC+03:00":20270322T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:dc9d9a19e88cedcd7392102d@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Петина Мари
  я Александровна\n\nУчебные материалы:\nВ к
- урс: https://pegas.bsu.edu.ru/course/view.php?id=1300\n\nЗаметки
- :
+ урс: https://pegas.bsuedu.ru/course/view.php?id=1300\n\nЗаметки:
 LOCATION:Онлайн
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -889,12 +632,12 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270322T154500
 DTEND;TZID="UTC+03:00":20270322T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:2a819e73e003689b2d875911@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: доц. Явурик Ольг
  а Васильевна\n\nУчебные материалы:\nВ курс
- : https://pegas.bsu.edu.ru/course/view.php?id=1300\n\nЗаметки:
+ : https://pegas.bsuedu.ru/course/view.php?id=1300\n\nЗаметки:
 LOCATION:Онлайн
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -906,31 +649,13 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270323T140000
 DTEND;TZID="UTC+03:00":20270323T153500
-DTSTAMP:20261211T085115Z
-UID:d3ecb3f47371d03ff003142a@belgu-parser
-DESCRIPTION:Тип занятия: Лабораторная\nПодгру
- ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
-  Николаевна\nУчебный корпус: №15\nАудитор
- ия: 5-32-1\n\nУчебные материалы:\nВ курс: https://p
- egas.bsu.edu.ru/course/view.php?id=7981\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 5-32-1
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лабораторная
-X-BELGU-PAIR-NUMBER:4
-X-BELGU-SUBGROUP:1 п/г
-X-BELGU-WORK-KIND:лаб.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Прикладное программирование
-DTSTART;TZID="UTC+03:00":20270323T140000
-DTEND;TZID="UTC+03:00":20270323T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:fc52f525c173381b57f038d4@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
  нко Олег Сергеевич\nУчебный корпус: №15\nА
  удитория: 5-32-2\n\nУчебные материалы:\nВ кур
- с: https://pegas.bsu.edu.ru/course/view.php?id=7981\n\nЗаметки:
+ с: https://pegas.bsuedu.ru/course/view.php?id=7981\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-32-2
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -939,16 +664,34 @@ X-BELGU-SUBGROUP:2 п/г
 X-BELGU-WORK-KIND:лаб.
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Прикладное программирование
+DTSTART;TZID="UTC+03:00":20270323T140000
+DTEND;TZID="UTC+03:00":20270323T153500
+DTSTAMP:20261224T131207Z
+UID:d3ecb3f47371d03ff003142a@belgu-parser
+DESCRIPTION:Тип занятия: Лабораторная\nПодгру
+ ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
+  Николаевна\nУчебный корпус: №15\nАудитор
+ ия: 5-32-1\n\nУчебные материалы:\nВ курс: https://p
+ egas.bsuedu.ru/course/view.php?id=7981\n\nЗаметки:
+LOCATION:Уч. корп. №15\, Ауд. 5-32-1
+STATUS:CONFIRMED
+X-BELGU-FULL-WORK-KIND:Лабораторная
+X-BELGU-PAIR-NUMBER:4
+X-BELGU-SUBGROUP:1 п/г
+X-BELGU-WORK-KIND:лаб.
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270329T140000
 DTEND;TZID="UTC+03:00":20270329T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:9ae3657932e1f6108947b4d6@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Петина Мари
  я Александровна\nУчебный корпус: №15\nАуд
  итория: 4-7-1\n\nУчебные материалы:\nВ курс: ht
- tps://pegas.bsu.edu.ru/course/view.php?id=1300\n\nЗаметки:
+ tps://pegas.bsuedu.ru/course/view.php?id=1300\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 4-7-1
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -960,13 +703,13 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270329T140000
 DTEND;TZID="UTC+03:00":20270329T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:a17c990c7abbd6c47872d90f@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: доц. Явурик Ольг
  а Васильевна\nУчебный корпус: №15\nАудито
  рия: 4-7-2\n\nУчебные материалы:\nВ курс: https://
- pegas.bsu.edu.ru/course/view.php?id=1300\n\nЗаметки:
+ pegas.bsuedu.ru/course/view.php?id=1300\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 4-7-2
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -978,49 +721,49 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270330T140000
 DTEND;TZID="UTC+03:00":20270330T153500
-DTSTAMP:20261211T085115Z
-UID:bdd803b8dbe287337c31a38e@belgu-parser
+DTSTAMP:20261224T131207Z
+UID:3b68e76438698a183f23e07d@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
- ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
-  Николаевна\nУчебный корпус: №15\nАудитор
- ия: 5-32-1\n\nУчебные материалы:\nВ курс: https://p
- egas.bsu.edu.ru/course/view.php?id=7981\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 5-32-1
+ ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
+ нко Олег Сергеевич\nУчебный корпус: №15\nА
+ удитория: 5-32-2\n\nУчебные материалы:\nВ кур
+ с: https://pegas.bsuedu.ru/course/view.php?id=7981\n\nЗаметки:
+LOCATION:Уч. корп. №15\, Ауд. 5-32-2
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
 X-BELGU-PAIR-NUMBER:4
-X-BELGU-SUBGROUP:1 п/г
+X-BELGU-SUBGROUP:2 п/г
 X-BELGU-WORK-KIND:лаб.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270330T140000
 DTEND;TZID="UTC+03:00":20270330T153500
-DTSTAMP:20261211T085115Z
-UID:3b68e76438698a183f23e07d@belgu-parser
+DTSTAMP:20261224T131207Z
+UID:bdd803b8dbe287337c31a38e@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
- ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
- нко Олег Сергеевич\nУчебный корпус: №15\nА
- удитория: 5-32-2\n\nУчебные материалы:\nВ кур
- с: https://pegas.bsu.edu.ru/course/view.php?id=7981\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 5-32-2
+ ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
+  Николаевна\nУчебный корпус: №15\nАудитор
+ ия: 5-32-1\n\nУчебные материалы:\nВ курс: https://p
+ egas.bsuedu.ru/course/view.php?id=7981\n\nЗаметки:
+LOCATION:Уч. корп. №15\, Ауд. 5-32-1
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
 X-BELGU-PAIR-NUMBER:4
-X-BELGU-SUBGROUP:2 п/г
+X-BELGU-SUBGROUP:1 п/г
 X-BELGU-WORK-KIND:лаб.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Химия
 DTSTART;TZID="UTC+03:00":20270405T140000
 DTEND;TZID="UTC+03:00":20270405T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:3e6fddc98cfcb63388d14a78@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПрепод
  аватель: доц. Дудина Софья Николаевна\nУч
  ебный корпус: №13\nАудитория: 6-5\n\nУчебные 
- материалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php
- ?id=12431\n\nЗаметки:
+ материалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?
+ id=12431\n\nЗаметки:
 LOCATION:Уч. корп. №13\, Ауд. 6-5
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -1031,13 +774,12 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270405T154500
 DTEND;TZID="UTC+03:00":20270405T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:557697ea551f8dc4810c2ed1@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Петина Мари
  я Александровна\n\nУчебные материалы:\nВ к
- урс: https://pegas.bsu.edu.ru/course/view.php?id=1300\n\nЗаметки
- :
+ урс: https://pegas.bsuedu.ru/course/view.php?id=1300\n\nЗаметки:
 LOCATION:Онлайн
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -1049,12 +791,12 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270405T154500
 DTEND;TZID="UTC+03:00":20270405T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:f710cac170cc116e2e8e3e52@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: доц. Явурик Ольг
  а Васильевна\n\nУчебные материалы:\nВ курс
- : https://pegas.bsu.edu.ru/course/view.php?id=1300\n\nЗаметки:
+ : https://pegas.bsuedu.ru/course/view.php?id=1300\n\nЗаметки:
 LOCATION:Онлайн
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -1066,31 +808,13 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270406T140000
 DTEND;TZID="UTC+03:00":20270406T153500
-DTSTAMP:20261211T085115Z
-UID:a706d32b47252ff2cd878cf0@belgu-parser
-DESCRIPTION:Тип занятия: Лабораторная\nПодгру
- ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
-  Николаевна\nУчебный корпус: №15\nАудитор
- ия: 5-32-1\n\nУчебные материалы:\nВ курс: https://p
- egas.bsu.edu.ru/course/view.php?id=7981\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 5-32-1
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лабораторная
-X-BELGU-PAIR-NUMBER:4
-X-BELGU-SUBGROUP:1 п/г
-X-BELGU-WORK-KIND:лаб.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Прикладное программирование
-DTSTART;TZID="UTC+03:00":20270406T140000
-DTEND;TZID="UTC+03:00":20270406T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:ce7374c2cc45c524ca7f19d5@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
  нко Олег Сергеевич\nУчебный корпус: №15\nА
  удитория: 5-32-2\n\nУчебные материалы:\nВ кур
- с: https://pegas.bsu.edu.ru/course/view.php?id=7981\n\nЗаметки:
+ с: https://pegas.bsuedu.ru/course/view.php?id=7981\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-32-2
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -1099,16 +823,34 @@ X-BELGU-SUBGROUP:2 п/г
 X-BELGU-WORK-KIND:лаб.
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Прикладное программирование
+DTSTART;TZID="UTC+03:00":20270406T140000
+DTEND;TZID="UTC+03:00":20270406T153500
+DTSTAMP:20261224T131207Z
+UID:a706d32b47252ff2cd878cf0@belgu-parser
+DESCRIPTION:Тип занятия: Лабораторная\nПодгру
+ ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
+  Николаевна\nУчебный корпус: №15\nАудитор
+ ия: 5-32-1\n\nУчебные материалы:\nВ курс: https://p
+ egas.bsuedu.ru/course/view.php?id=7981\n\nЗаметки:
+LOCATION:Уч. корп. №15\, Ауд. 5-32-1
+STATUS:CONFIRMED
+X-BELGU-FULL-WORK-KIND:Лабораторная
+X-BELGU-PAIR-NUMBER:4
+X-BELGU-SUBGROUP:1 п/г
+X-BELGU-WORK-KIND:лаб.
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270412T140000
 DTEND;TZID="UTC+03:00":20270412T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:2e6c3b1d0b8bb570abffe730@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Петина Мари
  я Александровна\nУчебный корпус: №15\nАуд
  итория: 4-7-1\n\nУчебные материалы:\nВ курс: ht
- tps://pegas.bsu.edu.ru/course/view.php?id=1300\n\nЗаметки:
+ tps://pegas.bsuedu.ru/course/view.php?id=1300\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 4-7-1
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -1120,13 +862,13 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270412T140000
 DTEND;TZID="UTC+03:00":20270412T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:98bc59690b0ebce687387161@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: доц. Явурик Ольг
  а Васильевна\nУчебный корпус: №15\nАудито
  рия: 4-7-2\n\nУчебные материалы:\nВ курс: https://
- pegas.bsu.edu.ru/course/view.php?id=1300\n\nЗаметки:
+ pegas.bsuedu.ru/course/view.php?id=1300\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 4-7-2
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -1138,31 +880,13 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270413T140000
 DTEND;TZID="UTC+03:00":20270413T153500
-DTSTAMP:20261211T085115Z
-UID:3fd44bbb5a2a4208246c6172@belgu-parser
-DESCRIPTION:Тип занятия: Лабораторная\nПодгру
- ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
-  Николаевна\nУчебный корпус: №15\nАудитор
- ия: 5-32-1\n\nУчебные материалы:\nВ курс: https://p
- egas.bsu.edu.ru/course/view.php?id=7981\n\nЗаметки:
-LOCATION:Уч. корп. №15\, Ауд. 5-32-1
-STATUS:CONFIRMED
-X-BELGU-FULL-WORK-KIND:Лабораторная
-X-BELGU-PAIR-NUMBER:4
-X-BELGU-SUBGROUP:1 п/г
-X-BELGU-WORK-KIND:лаб.
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Прикладное программирование
-DTSTART;TZID="UTC+03:00":20270413T140000
-DTEND;TZID="UTC+03:00":20270413T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:11e07bf99296f377c1420638@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
  нко Олег Сергеевич\nУчебный корпус: №15\nА
  удитория: 5-32-2\n\nУчебные материалы:\nВ кур
- с: https://pegas.bsu.edu.ru/course/view.php?id=7981\n\nЗаметки:
+ с: https://pegas.bsuedu.ru/course/view.php?id=7981\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-32-2
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -1171,16 +895,34 @@ X-BELGU-SUBGROUP:2 п/г
 X-BELGU-WORK-KIND:лаб.
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Прикладное программирование
+DTSTART;TZID="UTC+03:00":20270413T140000
+DTEND;TZID="UTC+03:00":20270413T153500
+DTSTAMP:20261224T131207Z
+UID:3fd44bbb5a2a4208246c6172@belgu-parser
+DESCRIPTION:Тип занятия: Лабораторная\nПодгру
+ ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
+  Николаевна\nУчебный корпус: №15\nАудитор
+ ия: 5-32-1\n\nУчебные материалы:\nВ курс: https://p
+ egas.bsuedu.ru/course/view.php?id=7981\n\nЗаметки:
+LOCATION:Уч. корп. №15\, Ауд. 5-32-1
+STATUS:CONFIRMED
+X-BELGU-FULL-WORK-KIND:Лабораторная
+X-BELGU-PAIR-NUMBER:4
+X-BELGU-SUBGROUP:1 п/г
+X-BELGU-WORK-KIND:лаб.
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Химия
 DTSTART;TZID="UTC+03:00":20270419T140000
 DTEND;TZID="UTC+03:00":20270419T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:17b5333000127c2527984a7e@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПрепод
  аватель: доц. Дудина Софья Николаевна\nУч
  ебный корпус: №13\nАудитория: 6-5\n\nУчебные 
- материалы:\nВ курс: https://pegas.bsu.edu.ru/course/view.php
- ?id=12431\n\nЗаметки:
+ материалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?
+ id=12431\n\nЗаметки:
 LOCATION:Уч. корп. №13\, Ауд. 6-5
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -1191,13 +933,12 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270419T154500
 DTEND;TZID="UTC+03:00":20270419T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:1f7c9fcf1de579209ac14f02@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Петина Мари
  я Александровна\n\nУчебные материалы:\nВ к
- урс: https://pegas.bsu.edu.ru/course/view.php?id=1300\n\nЗаметки
- :
+ урс: https://pegas.bsuedu.ru/course/view.php?id=1300\n\nЗаметки:
 LOCATION:Онлайн
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -1209,12 +950,12 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270419T154500
 DTEND;TZID="UTC+03:00":20270419T172000
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
 UID:6e4072c7a2354ec5ffad3399@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: доц. Явурик Ольг
  а Васильевна\n\nУчебные материалы:\nВ курс
- : https://pegas.bsu.edu.ru/course/view.php?id=1300\n\nЗаметки:
+ : https://pegas.bsuedu.ru/course/view.php?id=1300\n\nЗаметки:
 LOCATION:Онлайн
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -1226,13 +967,31 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270420T140000
 DTEND;TZID="UTC+03:00":20270420T153500
-DTSTAMP:20261211T085115Z
+DTSTAMP:20261224T131207Z
+UID:528492428343d79758430ccc@belgu-parser
+DESCRIPTION:Тип занятия: Лабораторная\nПодгру
+ ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
+ нко Олег Сергеевич\nУчебный корпус: №15\nА
+ удитория: 5-32-2\n\nУчебные материалы:\nВ кур
+ с: https://pegas.bsuedu.ru/course/view.php?id=7981\n\nЗаметки:
+LOCATION:Уч. корп. №15\, Ауд. 5-32-2
+STATUS:CONFIRMED
+X-BELGU-FULL-WORK-KIND:Лабораторная
+X-BELGU-PAIR-NUMBER:4
+X-BELGU-SUBGROUP:2 п/г
+X-BELGU-WORK-KIND:лаб.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Прикладное программирование
+DTSTART;TZID="UTC+03:00":20270420T140000
+DTEND;TZID="UTC+03:00":20270420T153500
+DTSTAMP:20261224T131207Z
 UID:98c5cdcf08176868956c872a@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
   Николаевна\nУчебный корпус: №15\nАудитор
  ия: 5-32-1\n\nУчебные материалы:\nВ курс: https://p
- egas.bsu.edu.ru/course/view.php?id=7981\n\nЗаметки:
+ egas.bsuedu.ru/course/view.php?id=7981\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-32-1
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
@@ -1241,21 +1000,162 @@ X-BELGU-SUBGROUP:1 п/г
 X-BELGU-WORK-KIND:лаб.
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Системный анализ
+DTSTART;TZID="UTC+03:00":20270426T140000
+DTEND;TZID="UTC+03:00":20270426T153500
+DTSTAMP:20261224T131207Z
+UID:96724a3c8a2e283877c6d5e9@belgu-parser
+DESCRIPTION:Тип занятия: Лабораторная\nПодгру
+ ппа: 1 п/г\nПреподаватель: доц. Петина Мари
+ я Александровна\nУчебный корпус: №15\nАуд
+ итория: 4-7-1\n\nУчебные материалы:\nВ курс: ht
+ tps://pegas.bsuedu.ru/course/view.php?id=1300\n\nЗаметки:
+LOCATION:Уч. корп. №15\, Ауд. 4-7-1
+STATUS:CONFIRMED
+X-BELGU-FULL-WORK-KIND:Лабораторная
+X-BELGU-PAIR-NUMBER:4
+X-BELGU-SUBGROUP:1 п/г
+X-BELGU-WORK-KIND:лаб.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Системный анализ
+DTSTART;TZID="UTC+03:00":20270426T140000
+DTEND;TZID="UTC+03:00":20270426T153500
+DTSTAMP:20261224T131207Z
+UID:3b32162505798f231058f820@belgu-parser
+DESCRIPTION:Тип занятия: Лабораторная\nПодгру
+ ппа: 2 п/г\nПреподаватель: доц. Явурик Ольг
+ а Васильевна\nУчебный корпус: №15\nАудито
+ рия: 4-7-2\n\nУчебные материалы:\nВ курс: https://
+ pegas.bsuedu.ru/course/view.php?id=1300\n\nЗаметки:
+LOCATION:Уч. корп. №15\, Ауд. 4-7-2
+STATUS:CONFIRMED
+X-BELGU-FULL-WORK-KIND:Лабораторная
+X-BELGU-PAIR-NUMBER:4
+X-BELGU-SUBGROUP:2 п/г
+X-BELGU-WORK-KIND:лаб.
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Прикладное программирование
-DTSTART;TZID="UTC+03:00":20270420T140000
-DTEND;TZID="UTC+03:00":20270420T153500
-DTSTAMP:20261211T085115Z
-UID:528492428343d79758430ccc@belgu-parser
+DTSTART;TZID="UTC+03:00":20270427T140000
+DTEND;TZID="UTC+03:00":20270427T153500
+DTSTAMP:20261224T131207Z
+UID:08ecccd88edb0cb7458d281d@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
  нко Олег Сергеевич\nУчебный корпус: №15\nА
  удитория: 5-32-2\n\nУчебные материалы:\nВ кур
- с: https://pegas.bsu.edu.ru/course/view.php?id=7981\n\nЗаметки:
+ с: https://pegas.bsuedu.ru/course/view.php?id=7981\n\nЗаметки:
 LOCATION:Уч. корп. №15\, Ауд. 5-32-2
 STATUS:CONFIRMED
 X-BELGU-FULL-WORK-KIND:Лабораторная
 X-BELGU-PAIR-NUMBER:4
 X-BELGU-SUBGROUP:2 п/г
+X-BELGU-WORK-KIND:лаб.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Прикладное программирование
+DTSTART;TZID="UTC+03:00":20270427T140000
+DTEND;TZID="UTC+03:00":20270427T153500
+DTSTAMP:20261224T131207Z
+UID:8d1948e3c0d377a8c3ef7a15@belgu-parser
+DESCRIPTION:Тип занятия: Лабораторная\nПодгру
+ ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
+  Николаевна\nУчебный корпус: №15\nАудитор
+ ия: 5-32-1\n\nУчебные материалы:\nВ курс: https://p
+ egas.bsuedu.ru/course/view.php?id=7981\n\nЗаметки:
+LOCATION:Уч. корп. №15\, Ауд. 5-32-1
+STATUS:CONFIRMED
+X-BELGU-FULL-WORK-KIND:Лабораторная
+X-BELGU-PAIR-NUMBER:4
+X-BELGU-SUBGROUP:1 п/г
+X-BELGU-WORK-KIND:лаб.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Химия
+DTSTART;TZID="UTC+03:00":20270503T140000
+DTEND;TZID="UTC+03:00":20270503T153500
+DTSTAMP:20261224T131207Z
+UID:658aee35c3221ab7341af765@belgu-parser
+DESCRIPTION:Тип занятия: Лабораторная\nПрепод
+ аватель: доц. Дудина Софья Николаевна\nУч
+ ебный корпус: №13\nАудитория: 6-5\n\nУчебные 
+ материалы:\nВ курс: https://pegas.bsuedu.ru/course/view.php?
+ id=12431\n\nЗаметки:
+LOCATION:Уч. корп. №13\, Ауд. 6-5
+STATUS:CONFIRMED
+X-BELGU-FULL-WORK-KIND:Лабораторная
+X-BELGU-PAIR-NUMBER:4
+X-BELGU-WORK-KIND:лаб.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Системный анализ
+DTSTART;TZID="UTC+03:00":20270503T154500
+DTEND;TZID="UTC+03:00":20270503T172000
+DTSTAMP:20261224T131207Z
+UID:114cf694753ca936cd2e5c78@belgu-parser
+DESCRIPTION:Тип занятия: Лабораторная\nПодгру
+ ппа: 1 п/г\nПреподаватель: доц. Петина Мари
+ я Александровна\n\nУчебные материалы:\nВ к
+ урс: https://pegas.bsuedu.ru/course/view.php?id=1300\n\nЗаметки:
+LOCATION:Онлайн
+STATUS:CONFIRMED
+X-BELGU-FULL-WORK-KIND:Лабораторная
+X-BELGU-PAIR-NUMBER:5
+X-BELGU-SUBGROUP:1 п/г
+X-BELGU-WORK-KIND:лаб.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Системный анализ
+DTSTART;TZID="UTC+03:00":20270503T154500
+DTEND;TZID="UTC+03:00":20270503T172000
+DTSTAMP:20261224T131207Z
+UID:2c4f3bf4491d57162ad3e888@belgu-parser
+DESCRIPTION:Тип занятия: Лабораторная\nПодгру
+ ппа: 2 п/г\nПреподаватель: доц. Явурик Ольг
+ а Васильевна\n\nУчебные материалы:\nВ курс
+ : https://pegas.bsuedu.ru/course/view.php?id=1300\n\nЗаметки:
+LOCATION:Онлайн
+STATUS:CONFIRMED
+X-BELGU-FULL-WORK-KIND:Лабораторная
+X-BELGU-PAIR-NUMBER:5
+X-BELGU-SUBGROUP:2 п/г
+X-BELGU-WORK-KIND:лаб.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Прикладное программирование
+DTSTART;TZID="UTC+03:00":20270504T140000
+DTEND;TZID="UTC+03:00":20270504T153500
+DTSTAMP:20261224T131207Z
+UID:d47c70775120692e5e35f829@belgu-parser
+DESCRIPTION:Тип занятия: Лабораторная\nПодгру
+ ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
+ нко Олег Сергеевич\nУчебный корпус: №15\nА
+ удитория: 5-32-2\n\nУчебные материалы:\nВ кур
+ с: https://pegas.bsuedu.ru/course/view.php?id=7981\n\nЗаметки:
+LOCATION:Уч. корп. №15\, Ауд. 5-32-2
+STATUS:CONFIRMED
+X-BELGU-FULL-WORK-KIND:Лабораторная
+X-BELGU-PAIR-NUMBER:4
+X-BELGU-SUBGROUP:2 п/г
+X-BELGU-WORK-KIND:лаб.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Прикладное программирование
+DTSTART;TZID="UTC+03:00":20270504T140000
+DTEND;TZID="UTC+03:00":20270504T153500
+DTSTAMP:20261224T131207Z
+UID:5a3741774bbf49b4ceeee51c@belgu-parser
+DESCRIPTION:Тип занятия: Лабораторная\nПодгру
+ ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
+  Николаевна\nУчебный корпус: №15\nАудитор
+ ия: 5-32-1\n\nУчебные материалы:\nВ курс: https://p
+ egas.bsuedu.ru/course/view.php?id=7981\n\nЗаметки:
+LOCATION:Уч. корп. №15\, Ауд. 5-32-1
+STATUS:CONFIRMED
+X-BELGU-FULL-WORK-KIND:Лабораторная
+X-BELGU-PAIR-NUMBER:4
+X-BELGU-SUBGROUP:1 п/г
 X-BELGU-WORK-KIND:лаб.
 END:VEVENT
 END:VCALENDAR
