@@ -11,7 +11,7 @@ SUMMARY:Элективные дисциплины по физическо
  й культуре и спорту
 DTSTART;TZID="UTC+03:00":20261221T083000
 DTEND;TZID="UTC+03:00":20261221T100500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:128b82a7988a8a26b895b430@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \n\nУчебные материалы:\nВ курс 1: https://pegas.bsued
@@ -26,7 +26,7 @@ BEGIN:VEVENT
 SUMMARY:Иностранный язык
 DTSTART;TZID="UTC+03:00":20261221T101500
 DTEND;TZID="UTC+03:00":20261221T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:1b8caf8dd71b268906948d2c@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 1 п/г\nПреподаватель: доц. Мир
@@ -46,7 +46,7 @@ BEGIN:VEVENT
 SUMMARY:История России
 DTSTART;TZID="UTC+03:00":20261221T120000
 DTEND;TZID="UTC+03:00":20261221T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:6d31a838e46568d5b29a70da@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: асс. Фартушной Никита Ол
@@ -64,7 +64,7 @@ SUMMARY:Элективные дисциплины по физическо
  й культуре и спорту
 DTSTART;TZID="UTC+03:00":20261222T083000
 DTEND;TZID="UTC+03:00":20261222T100500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:23f435587f4f560bc2989552@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \n\nУчебные материалы:\nВ курс 1: https://pegas.bsued
@@ -79,7 +79,7 @@ BEGIN:VEVENT
 SUMMARY:Безопасность жизнедеятельности
 DTSTART;TZID="UTC+03:00":20261223T083000
 DTEND;TZID="UTC+03:00":20261223T100500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:cc7fafab21f38e1f2d4da0fc@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 2 п/г\nПреподаватель: асс. Кос
@@ -98,7 +98,7 @@ BEGIN:VEVENT
 SUMMARY:Безопасность жизнедеятельности
 DTSTART;TZID="UTC+03:00":20261223T083000
 DTEND;TZID="UTC+03:00":20261223T100500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:960e7e04055607fdbb2f5378@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 3 п/г\nПреподаватель: асс. Дур
@@ -117,7 +117,7 @@ BEGIN:VEVENT
 SUMMARY:Безопасность жизнедеятельности
 DTSTART;TZID="UTC+03:00":20261223T083000
 DTEND;TZID="UTC+03:00":20261223T100500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:41aae6a00c3ad0c6c46ac9e5@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 4 п/г\nПреподаватель: асс. Рае
@@ -136,7 +136,7 @@ BEGIN:VEVENT
 SUMMARY:Безопасность жизнедеятельности
 DTSTART;TZID="UTC+03:00":20261223T083000
 DTEND;TZID="UTC+03:00":20261223T100500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:b887ecadc4d3125f88fd78c4@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 5 п/г\nПреподаватель: доц. Кис
@@ -155,7 +155,7 @@ BEGIN:VEVENT
 SUMMARY:Безопасность жизнедеятельности
 DTSTART;TZID="UTC+03:00":20261223T083000
 DTEND;TZID="UTC+03:00":20261223T100500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:62d1f8ef0041c9e055124405@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 1 п/г\nПреподаватель: ст.преп. 
@@ -174,7 +174,7 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20261223T101500
 DTEND;TZID="UTC+03:00":20261223T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:f4c4dd883d411077d1aaa846@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 4 п/г\nПреподаватель: доц. Пит
@@ -193,7 +193,7 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20261223T101500
 DTEND;TZID="UTC+03:00":20261223T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:4ae04fa6bc11b720ecf7ddde@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 2 п/г\nПреподаватель: доц. Вла
@@ -212,7 +212,7 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20261223T101500
 DTEND;TZID="UTC+03:00":20261223T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:fb2a48a0637bcebdb8027c1d@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 5 п/г\nПреподаватель: доц. Оса
@@ -231,7 +231,7 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20261223T101500
 DTEND;TZID="UTC+03:00":20261223T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:1dbc127079284cdc140f4086@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 3 п/г\nПреподаватель: доц. Тит
@@ -249,7 +249,7 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20261223T101500
 DTEND;TZID="UTC+03:00":20261223T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:9b5cf7e0ee343da310da55a8@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 1 п/г\nПреподаватель: асс. Гне
@@ -269,7 +269,7 @@ SUMMARY:Основы российской государственност
  и
 DTSTART;TZID="UTC+03:00":20261223T154500
 DTEND;TZID="UTC+03:00":20261223T172000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:dc0db13716f87470b79d5e81@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 3 п/г\nПреподаватель: доц. Хме
@@ -288,7 +288,7 @@ SUMMARY:Основы российской государственност
  и
 DTSTART;TZID="UTC+03:00":20261223T154500
 DTEND;TZID="UTC+03:00":20261223T172000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:2497af207f95034534701107@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 1 п/г\nПреподаватель: асс. Нес
@@ -307,7 +307,7 @@ SUMMARY:Основы российской государственност
  и
 DTSTART;TZID="UTC+03:00":20261223T154500
 DTEND;TZID="UTC+03:00":20261223T172000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:a59016e03e60f6d76654dde2@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 4 п/г\nПреподаватель: асс. Гет
@@ -326,7 +326,7 @@ SUMMARY:Основы российской государственност
  и
 DTSTART;TZID="UTC+03:00":20261223T154500
 DTEND;TZID="UTC+03:00":20261223T172000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:3a4f8418a31973c227147cf3@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 5 п/г\nПреподаватель: асс. Шма
@@ -345,7 +345,7 @@ SUMMARY:Основы российской государственност
  и
 DTSTART;TZID="UTC+03:00":20261223T154500
 DTEND;TZID="UTC+03:00":20261223T172000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:6548b072ce1a6a4e78b4efd4@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 2 п/г\nПреподаватель: доц. Кра
@@ -364,7 +364,7 @@ SUMMARY:Элективные дисциплины по физическо
  й культуре и спорту
 DTSTART;TZID="UTC+03:00":20261224T083000
 DTEND;TZID="UTC+03:00":20261224T100500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:38811d91189049e066779538@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \n\nУчебные материалы:\nВ курс 1: https://pegas.bsued
@@ -379,7 +379,7 @@ BEGIN:VEVENT
 SUMMARY:Основы высшей математики
 DTSTART;TZID="UTC+03:00":20261224T154500
 DTEND;TZID="UTC+03:00":20261224T172000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:4578ad2afb0f68e5f417e8b3@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Резниченко Татьяна 
@@ -396,7 +396,7 @@ BEGIN:VEVENT
 SUMMARY:Безопасность жизнедеятельности
 DTSTART;TZID="UTC+03:00":20261224T173000
 DTEND;TZID="UTC+03:00":20261224T190500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:c280699d22ba15d2f025b042@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 3 п/г\nПреподаватель: асс. Дур
@@ -415,7 +415,7 @@ BEGIN:VEVENT
 SUMMARY:Безопасность жизнедеятельности
 DTSTART;TZID="UTC+03:00":20261224T173000
 DTEND;TZID="UTC+03:00":20261224T190500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:b16adc89c9fd5219042f6224@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 4 п/г\nПреподаватель: асс. Рае
@@ -434,7 +434,7 @@ BEGIN:VEVENT
 SUMMARY:Безопасность жизнедеятельности
 DTSTART;TZID="UTC+03:00":20261224T173000
 DTEND;TZID="UTC+03:00":20261224T190500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:f98dba7c0c1bfbbc19a2378f@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 5 п/г\nПреподаватель: доц. Кис
@@ -453,7 +453,7 @@ BEGIN:VEVENT
 SUMMARY:Безопасность жизнедеятельности
 DTSTART;TZID="UTC+03:00":20261224T173000
 DTEND;TZID="UTC+03:00":20261224T190500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:cb6c9b378abee283e4cc8b39@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 1 п/г\nПреподаватель: ст.преп. 
@@ -472,7 +472,7 @@ BEGIN:VEVENT
 SUMMARY:Безопасность жизнедеятельности
 DTSTART;TZID="UTC+03:00":20261224T173000
 DTEND;TZID="UTC+03:00":20261224T190500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:0bbbd01aac0eb0d3d0eda69c@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 2 п/г\nПреподаватель: асс. Кос
@@ -492,7 +492,7 @@ SUMMARY:Элективные дисциплины по физическо
  й культуре и спорту
 DTSTART;TZID="UTC+03:00":20261225T083000
 DTEND;TZID="UTC+03:00":20261225T100500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:39ba9251647597357ac74edf@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \n\nУчебные материалы:\nВ курс 1: https://pegas.bsued
@@ -508,7 +508,7 @@ SUMMARY:Элективные дисциплины по физическо
  й культуре и спорту
 DTSTART;TZID="UTC+03:00":20261228T083000
 DTEND;TZID="UTC+03:00":20261228T100500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:bd2c66db13db5c8239fc9cfa@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \n\nУчебные материалы:\nВ курс 1: https://pegas.bsued
@@ -523,7 +523,7 @@ BEGIN:VEVENT
 SUMMARY:История России
 DTSTART;TZID="UTC+03:00":20270114T101500
 DTEND;TZID="UTC+03:00":20270114T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:851463c26d8f9e2290eccf43@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: асс. Фартушной Никита Ол
@@ -540,7 +540,7 @@ BEGIN:VEVENT
 SUMMARY:Иностранный язык
 DTSTART;TZID="UTC+03:00":20270201T120000
 DTEND;TZID="UTC+03:00":20270201T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:ce376ebbe9464f90c5f7abf1@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 1 п/г\nПреподаватель: доц. Мир
@@ -560,7 +560,7 @@ BEGIN:VEVENT
 SUMMARY:Дискретная математика
 DTSTART;TZID="UTC+03:00":20270208T101500
 DTEND;TZID="UTC+03:00":20270208T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:fce3f9bdb4051f345bd0282a@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Резниченко Татьяна 
@@ -578,7 +578,7 @@ BEGIN:VEVENT
 SUMMARY:Иностранный язык
 DTSTART;TZID="UTC+03:00":20270208T120000
 DTEND;TZID="UTC+03:00":20270208T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:14a2cd96862636a80206898b@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 1 п/г\nПреподаватель: доц. Мир
@@ -598,7 +598,7 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270210T083000
 DTEND;TZID="UTC+03:00":20270210T100500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:1c1a8ad4e71dfe9b911a4e5e@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 1 п/г\nПреподаватель: асс. Гне
@@ -617,7 +617,7 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270210T101500
 DTEND;TZID="UTC+03:00":20270210T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:d4aeee7771a80b1d31d9bbaf@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 2 п/г\nПреподаватель: асс. Гне
@@ -636,7 +636,7 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270210T120000
 DTEND;TZID="UTC+03:00":20270210T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:7f53cd54684dac3b859dde52@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 4 п/г\nПреподаватель: доц. Цел
@@ -655,7 +655,7 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270210T120000
 DTEND;TZID="UTC+03:00":20270210T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:95c4fe6419bf559cc1776103@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 3 п/г\nПреподаватель: доц. Тит
@@ -673,7 +673,7 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270210T120000
 DTEND;TZID="UTC+03:00":20270210T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:fb91663ab66d1ad68389dbfb@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 5 п/г\nПреподаватель: доц. Оса
@@ -692,7 +692,7 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика
 DTSTART;TZID="UTC+03:00":20270212T101500
 DTEND;TZID="UTC+03:00":20270212T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:2cab8e4321c940b7bb65a6dc@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Резниченко Татьяна 
@@ -709,7 +709,7 @@ BEGIN:VEVENT
 SUMMARY:Философия
 DTSTART;TZID="UTC+03:00":20270212T120000
 DTEND;TZID="UTC+03:00":20270212T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:9b8b753f2ec015dc7245a2c2@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: асс. Орлова Дарья Дмитри
@@ -726,7 +726,7 @@ BEGIN:VEVENT
 SUMMARY:Экономика
 DTSTART;TZID="UTC+03:00":20270212T140000
 DTEND;TZID="UTC+03:00":20270212T153500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:01d74061e1ed115957f10cfb@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Борзенкова Надежда 
@@ -743,7 +743,7 @@ BEGIN:VEVENT
 SUMMARY:Дискретная математика
 DTSTART;TZID="UTC+03:00":20270215T101500
 DTEND;TZID="UTC+03:00":20270215T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:c7f7c30c7922338327a24f6a@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Резниченко Татьяна 
@@ -761,7 +761,7 @@ BEGIN:VEVENT
 SUMMARY:Иностранный язык
 DTSTART;TZID="UTC+03:00":20270215T120000
 DTEND;TZID="UTC+03:00":20270215T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:3a9923e0d458e08023441416@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 1 п/г\nПреподаватель: доц. Мир
@@ -781,7 +781,7 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика
 DTSTART;TZID="UTC+03:00":20270219T101500
 DTEND;TZID="UTC+03:00":20270219T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:d025b60c170ebfdb10e1d020@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Резниченко Татьяна 
@@ -798,7 +798,7 @@ BEGIN:VEVENT
 SUMMARY:Философия
 DTSTART;TZID="UTC+03:00":20270219T120000
 DTEND;TZID="UTC+03:00":20270219T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:a7367585f4c334ad9496e3cf@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: асс. Орлова Дарья Дмитри
@@ -815,7 +815,7 @@ BEGIN:VEVENT
 SUMMARY:Дискретная математика
 DTSTART;TZID="UTC+03:00":20270222T101500
 DTEND;TZID="UTC+03:00":20270222T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:bd3db3dc0f03f7541b9701aa@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Резниченко Татьяна 
@@ -833,7 +833,7 @@ BEGIN:VEVENT
 SUMMARY:Иностранный язык
 DTSTART;TZID="UTC+03:00":20270222T120000
 DTEND;TZID="UTC+03:00":20270222T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:85ccc13b0f2e9503be65a5a6@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 1 п/г\nПреподаватель: доц. Мир
@@ -853,7 +853,7 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270224T083000
 DTEND;TZID="UTC+03:00":20270224T100500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:ab43f79bfd4733ecbb322329@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 1 п/г\nПреподаватель: асс. Гне
@@ -872,7 +872,7 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270224T101500
 DTEND;TZID="UTC+03:00":20270224T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:f5a2d34d18ae0ddb041acf2e@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 2 п/г\nПреподаватель: асс. Гне
@@ -891,7 +891,7 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270224T120000
 DTEND;TZID="UTC+03:00":20270224T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:ca324facce66d8b2f1de8127@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 4 п/г\nПреподаватель: доц. Цел
@@ -910,7 +910,7 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270224T120000
 DTEND;TZID="UTC+03:00":20270224T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:f7e3326acc099a31635aa11f@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 3 п/г\nПреподаватель: доц. Тит
@@ -928,7 +928,7 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270224T120000
 DTEND;TZID="UTC+03:00":20270224T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:92546806941b7bb1344396b0@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 5 п/г\nПреподаватель: доц. Оса
@@ -947,7 +947,7 @@ BEGIN:VEVENT
 SUMMARY:История России
 DTSTART;TZID="UTC+03:00":20270225T101500
 DTEND;TZID="UTC+03:00":20270225T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:0e3967dda580e82e3809eb0e@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: асс. Фартушной Никита Ол
@@ -964,7 +964,7 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика
 DTSTART;TZID="UTC+03:00":20270226T101500
 DTEND;TZID="UTC+03:00":20270226T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:2268fe5a99bf8b7d5618ec76@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Резниченко Татьяна 
@@ -981,7 +981,7 @@ BEGIN:VEVENT
 SUMMARY:Философия
 DTSTART;TZID="UTC+03:00":20270226T120000
 DTEND;TZID="UTC+03:00":20270226T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:0dc1fb4399b139195de2103a@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: асс. Орлова Дарья Дмитри
@@ -998,7 +998,7 @@ BEGIN:VEVENT
 SUMMARY:Экономика
 DTSTART;TZID="UTC+03:00":20270226T140000
 DTEND;TZID="UTC+03:00":20270226T153500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:e8ab44948a0f65276cbce57d@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Борзенкова Надежда 
@@ -1015,7 +1015,7 @@ BEGIN:VEVENT
 SUMMARY:Дискретная математика
 DTSTART;TZID="UTC+03:00":20270301T101500
 DTEND;TZID="UTC+03:00":20270301T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:bbc2dc862f59a0f829bf7239@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Резниченко Татьяна 
@@ -1033,7 +1033,7 @@ BEGIN:VEVENT
 SUMMARY:Иностранный язык
 DTSTART;TZID="UTC+03:00":20270301T120000
 DTEND;TZID="UTC+03:00":20270301T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:3614384da8548e77a8d6fd12@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 1 п/г\nПреподаватель: доц. Мир
@@ -1053,7 +1053,7 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика
 DTSTART;TZID="UTC+03:00":20270305T101500
 DTEND;TZID="UTC+03:00":20270305T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:06744f9dc14d50310730ae1b@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Резниченко Татьяна 
@@ -1070,7 +1070,7 @@ BEGIN:VEVENT
 SUMMARY:Философия
 DTSTART;TZID="UTC+03:00":20270305T120000
 DTEND;TZID="UTC+03:00":20270305T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:51e15cbe3998595d0d7589a8@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: асс. Орлова Дарья Дмитри
@@ -1087,7 +1087,7 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270310T083000
 DTEND;TZID="UTC+03:00":20270310T100500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:131c73428959ce3ade49c0ba@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 1 п/г\nПреподаватель: асс. Гне
@@ -1106,7 +1106,7 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270310T101500
 DTEND;TZID="UTC+03:00":20270310T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:cfcec89896fa0b51496c702d@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 2 п/г\nПреподаватель: асс. Гне
@@ -1125,7 +1125,7 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270310T120000
 DTEND;TZID="UTC+03:00":20270310T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:83f8a2937cd227db023bce10@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 4 п/г\nПреподаватель: доц. Цел
@@ -1144,7 +1144,7 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270310T120000
 DTEND;TZID="UTC+03:00":20270310T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:36678de6979dff11a1e69bf8@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 3 п/г\nПреподаватель: доц. Тит
@@ -1162,7 +1162,7 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270310T120000
 DTEND;TZID="UTC+03:00":20270310T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:7bdee9d4fd09d1de081afaff@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 5 п/г\nПреподаватель: доц. Оса
@@ -1181,7 +1181,7 @@ BEGIN:VEVENT
 SUMMARY:История России
 DTSTART;TZID="UTC+03:00":20270311T101500
 DTEND;TZID="UTC+03:00":20270311T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:399758b7de0e086e642db613@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: асс. Фартушной Никита Ол
@@ -1198,7 +1198,7 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика
 DTSTART;TZID="UTC+03:00":20270312T101500
 DTEND;TZID="UTC+03:00":20270312T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:8816648eadd798151e1e3689@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Резниченко Татьяна 
@@ -1215,7 +1215,7 @@ BEGIN:VEVENT
 SUMMARY:Философия
 DTSTART;TZID="UTC+03:00":20270312T120000
 DTEND;TZID="UTC+03:00":20270312T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:319686fe8724e7f1476525d1@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: асс. Орлова Дарья Дмитри
@@ -1232,7 +1232,7 @@ BEGIN:VEVENT
 SUMMARY:Экономика
 DTSTART;TZID="UTC+03:00":20270312T140000
 DTEND;TZID="UTC+03:00":20270312T153500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:64f4305d7e66235614fcb51c@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Борзенкова Надежда 
@@ -1249,7 +1249,7 @@ BEGIN:VEVENT
 SUMMARY:Дискретная математика
 DTSTART;TZID="UTC+03:00":20270315T101500
 DTEND;TZID="UTC+03:00":20270315T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:1ce7d4cd1846679093aca00c@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Резниченко Татьяна 
@@ -1267,7 +1267,7 @@ BEGIN:VEVENT
 SUMMARY:Иностранный язык
 DTSTART;TZID="UTC+03:00":20270315T120000
 DTEND;TZID="UTC+03:00":20270315T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:05dfc61273d8611e41e45ef8@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 1 п/г\nПреподаватель: доц. Мир
@@ -1287,7 +1287,7 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика
 DTSTART;TZID="UTC+03:00":20270319T083000
 DTEND;TZID="UTC+03:00":20270319T100500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:5ce581261bf1219d126675ff@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Резниченко Татьяна 
@@ -1304,7 +1304,7 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика
 DTSTART;TZID="UTC+03:00":20270319T101500
 DTEND;TZID="UTC+03:00":20270319T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:fd5b7f71c0c31b7986583abb@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Резниченко Татьяна 
@@ -1321,7 +1321,7 @@ BEGIN:VEVENT
 SUMMARY:Философия
 DTSTART;TZID="UTC+03:00":20270319T120000
 DTEND;TZID="UTC+03:00":20270319T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:31c67f79299ff29991e4caa4@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: асс. Орлова Дарья Дмитри
@@ -1338,7 +1338,7 @@ BEGIN:VEVENT
 SUMMARY:Дискретная математика
 DTSTART;TZID="UTC+03:00":20270322T101500
 DTEND;TZID="UTC+03:00":20270322T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:d543667530c5b31017b464e7@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Резниченко Татьяна 
@@ -1356,7 +1356,7 @@ BEGIN:VEVENT
 SUMMARY:Иностранный язык
 DTSTART;TZID="UTC+03:00":20270322T120000
 DTEND;TZID="UTC+03:00":20270322T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:928755af83f1c2ebe10ef855@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 1 п/г\nПреподаватель: доц. Мир
@@ -1376,7 +1376,7 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270324T083000
 DTEND;TZID="UTC+03:00":20270324T100500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:94d8c11fdd5f00f65e348915@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 1 п/г\nПреподаватель: асс. Гне
@@ -1395,7 +1395,7 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270324T101500
 DTEND;TZID="UTC+03:00":20270324T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:67a81e1a25e1e7ac12971b2b@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 2 п/г\nПреподаватель: асс. Гне
@@ -1414,7 +1414,7 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270324T120000
 DTEND;TZID="UTC+03:00":20270324T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:e94a5eb09d9f606bf5b5f619@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 4 п/г\nПреподаватель: доц. Цел
@@ -1433,7 +1433,7 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270324T120000
 DTEND;TZID="UTC+03:00":20270324T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:9e9211602ce6c8679452385c@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 3 п/г\nПреподаватель: доц. Тит
@@ -1451,7 +1451,7 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270324T120000
 DTEND;TZID="UTC+03:00":20270324T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:b59be2944c2dd7f5a240b173@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 5 п/г\nПреподаватель: доц. Оса
@@ -1470,7 +1470,7 @@ BEGIN:VEVENT
 SUMMARY:История России
 DTSTART;TZID="UTC+03:00":20270325T101500
 DTEND;TZID="UTC+03:00":20270325T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:dca7a211512a14d45a220d85@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: асс. Фартушной Никита Ол
@@ -1487,7 +1487,7 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика
 DTSTART;TZID="UTC+03:00":20270326T101500
 DTEND;TZID="UTC+03:00":20270326T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:587b56b12eb5f2fc41b3caa8@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Резниченко Татьяна 
@@ -1504,7 +1504,7 @@ BEGIN:VEVENT
 SUMMARY:Философия
 DTSTART;TZID="UTC+03:00":20270326T120000
 DTEND;TZID="UTC+03:00":20270326T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:c9942429e8fcb1e641c25f0e@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: асс. Орлова Дарья Дмитри
@@ -1521,7 +1521,7 @@ BEGIN:VEVENT
 SUMMARY:Экономика
 DTSTART;TZID="UTC+03:00":20270326T140000
 DTEND;TZID="UTC+03:00":20270326T153500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:6d71500e6403f46a209791e0@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Борзенкова Надежда 
@@ -1538,7 +1538,7 @@ BEGIN:VEVENT
 SUMMARY:Дискретная математика
 DTSTART;TZID="UTC+03:00":20270329T101500
 DTEND;TZID="UTC+03:00":20270329T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:f6f9299c1b22fc93704ed187@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Резниченко Татьяна 
@@ -1556,7 +1556,7 @@ BEGIN:VEVENT
 SUMMARY:Иностранный язык
 DTSTART;TZID="UTC+03:00":20270329T120000
 DTEND;TZID="UTC+03:00":20270329T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:34c2a963a76ba6da3ac18665@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 1 п/г\nПреподаватель: доц. Мир
@@ -1576,7 +1576,7 @@ BEGIN:VEVENT
 SUMMARY:История России
 DTSTART;TZID="UTC+03:00":20270401T101500
 DTEND;TZID="UTC+03:00":20270401T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:911bc97538c0a8e6adef8455@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: асс. Фартушной Никита Ол
@@ -1593,7 +1593,7 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика
 DTSTART;TZID="UTC+03:00":20270402T083000
 DTEND;TZID="UTC+03:00":20270402T100500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:8a5f108069f7e4c05ab48de5@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Резниченко Татьяна 
@@ -1610,7 +1610,7 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика
 DTSTART;TZID="UTC+03:00":20270402T101500
 DTEND;TZID="UTC+03:00":20270402T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:2ef0fbd66eb58786d4032d44@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Резниченко Татьяна 
@@ -1627,7 +1627,7 @@ BEGIN:VEVENT
 SUMMARY:Философия
 DTSTART;TZID="UTC+03:00":20270402T120000
 DTEND;TZID="UTC+03:00":20270402T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:2286e04cb7bebed8f22da171@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: асс. Орлова Дарья Дмитри
@@ -1644,7 +1644,7 @@ BEGIN:VEVENT
 SUMMARY:Дискретная математика
 DTSTART;TZID="UTC+03:00":20270405T101500
 DTEND;TZID="UTC+03:00":20270405T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:3aaaf66b414e953c44db844d@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Резниченко Татьяна 
@@ -1662,7 +1662,7 @@ BEGIN:VEVENT
 SUMMARY:Иностранный язык
 DTSTART;TZID="UTC+03:00":20270405T120000
 DTEND;TZID="UTC+03:00":20270405T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:cbec8b19616bdbb0378411ab@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 1 п/г\nПреподаватель: доц. Мир
@@ -1682,7 +1682,7 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270407T083000
 DTEND;TZID="UTC+03:00":20270407T100500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:17b18098ec92f91a1b2936ee@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 1 п/г\nПреподаватель: асс. Гне
@@ -1701,7 +1701,7 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270407T101500
 DTEND;TZID="UTC+03:00":20270407T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:26a2271e27f775fcc8cdadea@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 2 п/г\nПреподаватель: асс. Гне
@@ -1720,7 +1720,7 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270407T120000
 DTEND;TZID="UTC+03:00":20270407T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:5c1f038218b4196da6a2eff2@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 4 п/г\nПреподаватель: доц. Цел
@@ -1739,7 +1739,7 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270407T120000
 DTEND;TZID="UTC+03:00":20270407T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:efd6a1f79025b29d743b49c5@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 3 п/г\nПреподаватель: доц. Тит
@@ -1757,7 +1757,7 @@ BEGIN:VEVENT
 SUMMARY:Основы проектного менеджмента
 DTSTART;TZID="UTC+03:00":20270407T120000
 DTEND;TZID="UTC+03:00":20270407T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:ad414bf9e5de5b7ee4562950@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 5 п/г\nПреподаватель: доц. Оса
@@ -1776,7 +1776,7 @@ BEGIN:VEVENT
 SUMMARY:История России
 DTSTART;TZID="UTC+03:00":20270408T101500
 DTEND;TZID="UTC+03:00":20270408T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:25895a14e18b9ee2dc4e63fe@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: асс. Фартушной Никита Ол
@@ -1793,7 +1793,7 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика
 DTSTART;TZID="UTC+03:00":20270409T101500
 DTEND;TZID="UTC+03:00":20270409T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:7dcfff5b883af15653b89efb@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Резниченко Татьяна 
@@ -1810,7 +1810,7 @@ BEGIN:VEVENT
 SUMMARY:Философия
 DTSTART;TZID="UTC+03:00":20270409T120000
 DTEND;TZID="UTC+03:00":20270409T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:6fa17bb4b81c9795ebe9faf8@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: асс. Орлова Дарья Дмитри
@@ -1827,7 +1827,7 @@ BEGIN:VEVENT
 SUMMARY:Экономика
 DTSTART;TZID="UTC+03:00":20270409T140000
 DTEND;TZID="UTC+03:00":20270409T153500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:2ba4965ed2612c919069b86f@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Борзенкова Надежда 
@@ -1844,7 +1844,7 @@ BEGIN:VEVENT
 SUMMARY:Дискретная математика
 DTSTART;TZID="UTC+03:00":20270412T101500
 DTEND;TZID="UTC+03:00":20270412T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:cec4f64afc40175a8ea40cb8@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Резниченко Татьяна 
@@ -1862,7 +1862,7 @@ BEGIN:VEVENT
 SUMMARY:Иностранный язык
 DTSTART;TZID="UTC+03:00":20270412T120000
 DTEND;TZID="UTC+03:00":20270412T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:68797be61b232a671396f0f4@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 1 п/г\nПреподаватель: доц. Мир
@@ -1882,7 +1882,7 @@ BEGIN:VEVENT
 SUMMARY:История России
 DTSTART;TZID="UTC+03:00":20270415T101500
 DTEND;TZID="UTC+03:00":20270415T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:28cb34285475bf0fda29062a@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: асс. Фартушной Никита Ол
@@ -1899,7 +1899,7 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика
 DTSTART;TZID="UTC+03:00":20270416T083000
 DTEND;TZID="UTC+03:00":20270416T100500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:6641dc75cd13c722f52c9eca@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Резниченко Татьяна 
@@ -1916,7 +1916,7 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика
 DTSTART;TZID="UTC+03:00":20270416T101500
 DTEND;TZID="UTC+03:00":20270416T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:cf69eca850247cc7820195bd@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Резниченко Татьяна 
@@ -1933,7 +1933,7 @@ BEGIN:VEVENT
 SUMMARY:Философия
 DTSTART;TZID="UTC+03:00":20270416T120000
 DTEND;TZID="UTC+03:00":20270416T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:5c878e2b1e768ccfca38f201@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: асс. Орлова Дарья Дмитри
@@ -1950,7 +1950,7 @@ BEGIN:VEVENT
 SUMMARY:Дискретная математика
 DTSTART;TZID="UTC+03:00":20270419T101500
 DTEND;TZID="UTC+03:00":20270419T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:1630f33c40eb0c01a9796b42@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Резниченко Татьяна 
@@ -1968,7 +1968,7 @@ BEGIN:VEVENT
 SUMMARY:Иностранный язык
 DTSTART;TZID="UTC+03:00":20270419T120000
 DTEND;TZID="UTC+03:00":20270419T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:57a3987a2d14b8c88f6e99c7@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 1 п/г\nПреподаватель: доц. Мир
@@ -1988,7 +1988,7 @@ BEGIN:VEVENT
 SUMMARY:История России
 DTSTART;TZID="UTC+03:00":20270422T101500
 DTEND;TZID="UTC+03:00":20270422T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:890dd8ebf244d3d2517461e8@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: асс. Фартушной Никита Ол
@@ -2005,7 +2005,7 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика
 DTSTART;TZID="UTC+03:00":20270423T101500
 DTEND;TZID="UTC+03:00":20270423T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:ab5d5b2ec3ef1f83f9128f63@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Резниченко Татьяна 
@@ -2022,7 +2022,7 @@ BEGIN:VEVENT
 SUMMARY:Философия
 DTSTART;TZID="UTC+03:00":20270423T120000
 DTEND;TZID="UTC+03:00":20270423T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:548d978e133e8a95b970d384@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: асс. Орлова Дарья Дмитри
@@ -2039,7 +2039,7 @@ BEGIN:VEVENT
 SUMMARY:Экономика
 DTSTART;TZID="UTC+03:00":20270423T140000
 DTEND;TZID="UTC+03:00":20270423T153500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:8b2b950ec63296661298e08b@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Борзенкова Надежда 
@@ -2056,7 +2056,7 @@ BEGIN:VEVENT
 SUMMARY:Дискретная математика
 DTSTART;TZID="UTC+03:00":20270426T101500
 DTEND;TZID="UTC+03:00":20270426T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:766e7ab742f9bbfe06ec9982@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Резниченко Татьяна 
@@ -2074,7 +2074,7 @@ BEGIN:VEVENT
 SUMMARY:Иностранный язык
 DTSTART;TZID="UTC+03:00":20270426T120000
 DTEND;TZID="UTC+03:00":20270426T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:4b3feac2f07dd0b0c27e7473@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 1 п/г\nПреподаватель: доц. Мир
@@ -2094,7 +2094,7 @@ BEGIN:VEVENT
 SUMMARY:История России
 DTSTART;TZID="UTC+03:00":20270429T101500
 DTEND;TZID="UTC+03:00":20270429T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:4346793dc213fc045d52d8da@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: асс. Фартушной Никита Ол
@@ -2111,7 +2111,7 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика
 DTSTART;TZID="UTC+03:00":20270430T083000
 DTEND;TZID="UTC+03:00":20270430T100500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:ba7f31d53f83bd100d234b62@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Резниченко Татьяна 
@@ -2128,7 +2128,7 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика
 DTSTART;TZID="UTC+03:00":20270430T101500
 DTEND;TZID="UTC+03:00":20270430T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:60e477d2bacf170a07c2feed@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Резниченко Татьяна 
@@ -2145,7 +2145,7 @@ BEGIN:VEVENT
 SUMMARY:Философия
 DTSTART;TZID="UTC+03:00":20270430T120000
 DTEND;TZID="UTC+03:00":20270430T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:6ab1a4b5981bfb563861f268@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: асс. Орлова Дарья Дмитри
@@ -2162,7 +2162,7 @@ BEGIN:VEVENT
 SUMMARY:Дискретная математика
 DTSTART;TZID="UTC+03:00":20270503T101500
 DTEND;TZID="UTC+03:00":20270503T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:c6c20aa84c34b2c0b1d3162c@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Резниченко Татьяна 
@@ -2180,7 +2180,7 @@ BEGIN:VEVENT
 SUMMARY:Иностранный язык
 DTSTART;TZID="UTC+03:00":20270503T120000
 DTEND;TZID="UTC+03:00":20270503T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:edbd1e027ba74b199a0b739a@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПодгруппа: 1 п/г\nПреподаватель: доц. Мир
@@ -2200,7 +2200,7 @@ BEGIN:VEVENT
 SUMMARY:История России
 DTSTART;TZID="UTC+03:00":20270506T101500
 DTEND;TZID="UTC+03:00":20270506T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:7948ff239d7e55ee59bf9dae@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: асс. Фартушной Никита Ол
@@ -2217,7 +2217,7 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика
 DTSTART;TZID="UTC+03:00":20270507T101500
 DTEND;TZID="UTC+03:00":20270507T115000
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:b71c04b0f3a9c43b328b12c0@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Резниченко Татьяна 
@@ -2234,7 +2234,7 @@ BEGIN:VEVENT
 SUMMARY:Философия
 DTSTART;TZID="UTC+03:00":20270507T120000
 DTEND;TZID="UTC+03:00":20270507T133500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:0d9c5e0201eee0390dec5145@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: асс. Орлова Дарья Дмитри
@@ -2251,7 +2251,7 @@ BEGIN:VEVENT
 SUMMARY:Экономика
 DTSTART;TZID="UTC+03:00":20270507T140000
 DTEND;TZID="UTC+03:00":20270507T153500
-DTSTAMP:20261224T222818Z
+DTSTAMP:20261225T043239Z
 UID:e24b534767120db187acc2fc@belgu-parser
 DESCRIPTION:Тип занятия: Практическое занятие
  \nПреподаватель: доц. Борзенкова Надежда 
