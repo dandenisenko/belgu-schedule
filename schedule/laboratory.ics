@@ -10,7 +10,7 @@ BEGIN:VEVENT
 SUMMARY:Теоретические основы кибернетики
 DTSTART;TZID="UTC+03:00":20270111T154500
 DTEND;TZID="UTC+03:00":20270111T172000
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:7a38664d98816d23e8e0f8bf@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: доц. Мигаль Лари
@@ -28,7 +28,7 @@ BEGIN:VEVENT
 SUMMARY:Теоретические основы кибернетики
 DTSTART;TZID="UTC+03:00":20270114T083000
 DTEND;TZID="UTC+03:00":20270114T100500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:d56b66699ba959332d459687@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: доц. Мигаль Лари
@@ -46,7 +46,7 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270114T120000
 DTEND;TZID="UTC+03:00":20270114T133500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:77b0bbde24f8d40ce6ec1065@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
@@ -64,7 +64,7 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270114T120000
 DTEND;TZID="UTC+03:00":20270114T133500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:f942dedd5bffcf0646f5ee88@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
@@ -82,7 +82,7 @@ BEGIN:VEVENT
 SUMMARY:Химия
 DTSTART;TZID="UTC+03:00":20270208T140000
 DTEND;TZID="UTC+03:00":20270208T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:a4c2bbd16a2b249d274b9500@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПрепод
  аватель: доц. Дудина Софья Николаевна\nУч
@@ -99,7 +99,7 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270208T154500
 DTEND;TZID="UTC+03:00":20270208T172000
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:999d6dda6f18154fd6d2c5b4@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Петина Мари
@@ -116,7 +116,7 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270208T154500
 DTEND;TZID="UTC+03:00":20270208T172000
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:c07d4e760bd8af041462ac0e@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: доц. Явурик Ольг
@@ -133,7 +133,7 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270209T140000
 DTEND;TZID="UTC+03:00":20270209T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:d896feedfe5097184823082a@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
@@ -151,7 +151,7 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270209T140000
 DTEND;TZID="UTC+03:00":20270209T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:80ac6340a4b8572041dce241@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
@@ -169,7 +169,7 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270215T140000
 DTEND;TZID="UTC+03:00":20270215T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:68c9cfb990b2a390c72ab2f6@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Петина Мари
@@ -187,7 +187,7 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270215T140000
 DTEND;TZID="UTC+03:00":20270215T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:4ede32f39295e72aa7b95ce2@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: доц. Явурик Ольг
@@ -205,7 +205,7 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270216T140000
 DTEND;TZID="UTC+03:00":20270216T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:049e351f76b6ad7dec8b16ef@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
@@ -223,7 +223,7 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270216T140000
 DTEND;TZID="UTC+03:00":20270216T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:0f11ab3905d1b1ddba250993@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
@@ -241,7 +241,7 @@ BEGIN:VEVENT
 SUMMARY:Химия
 DTSTART;TZID="UTC+03:00":20270222T140000
 DTEND;TZID="UTC+03:00":20270222T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:42381309e585e5d33dca1cf7@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПрепод
  аватель: доц. Дудина Софья Николаевна\nУч
@@ -258,7 +258,7 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270222T154500
 DTEND;TZID="UTC+03:00":20270222T172000
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:118db8cfaa531b86c8002b9a@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Петина Мари
@@ -275,7 +275,7 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270222T154500
 DTEND;TZID="UTC+03:00":20270222T172000
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:53821489688690fbdc86b2f9@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: доц. Явурик Ольг
@@ -292,7 +292,7 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270301T140000
 DTEND;TZID="UTC+03:00":20270301T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:3c32b565569a02c34fe117a9@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Петина Мари
@@ -310,7 +310,7 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270301T140000
 DTEND;TZID="UTC+03:00":20270301T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:4c4590ce3afe550632a5a00d@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: доц. Явурик Ольг
@@ -328,7 +328,7 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270302T140000
 DTEND;TZID="UTC+03:00":20270302T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:7f53b4bb9da890efe6c6eee5@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
@@ -346,7 +346,7 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270302T140000
 DTEND;TZID="UTC+03:00":20270302T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:5ef6a2348597518f78a16497@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
@@ -364,7 +364,7 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270309T140000
 DTEND;TZID="UTC+03:00":20270309T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:c67c0a375c726e621f3728ee@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
@@ -382,7 +382,7 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270309T140000
 DTEND;TZID="UTC+03:00":20270309T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:7b826b63ca04e48dadaabec6@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
@@ -400,7 +400,7 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270315T140000
 DTEND;TZID="UTC+03:00":20270315T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:940e8e6114013ff6c08fffc3@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Петина Мари
@@ -418,7 +418,7 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270315T140000
 DTEND;TZID="UTC+03:00":20270315T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:1537d8ee021d02b482ccab0b@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: доц. Явурик Ольг
@@ -436,7 +436,7 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270316T140000
 DTEND;TZID="UTC+03:00":20270316T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:efc9e3a8469cb48520dc3477@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
@@ -454,7 +454,7 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270316T140000
 DTEND;TZID="UTC+03:00":20270316T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:97c284672b1c2aec1b076430@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
@@ -472,7 +472,7 @@ BEGIN:VEVENT
 SUMMARY:Химия
 DTSTART;TZID="UTC+03:00":20270322T140000
 DTEND;TZID="UTC+03:00":20270322T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:0a5365f246d948e32dc5ca0a@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПрепод
  аватель: доц. Дудина Софья Николаевна\nУч
@@ -489,7 +489,7 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270322T154500
 DTEND;TZID="UTC+03:00":20270322T172000
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:dc9d9a19e88cedcd7392102d@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Петина Мари
@@ -506,7 +506,7 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270322T154500
 DTEND;TZID="UTC+03:00":20270322T172000
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:2a819e73e003689b2d875911@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: доц. Явурик Ольг
@@ -523,7 +523,7 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270323T140000
 DTEND;TZID="UTC+03:00":20270323T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:fc52f525c173381b57f038d4@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
@@ -541,7 +541,7 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270323T140000
 DTEND;TZID="UTC+03:00":20270323T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:d3ecb3f47371d03ff003142a@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
@@ -559,7 +559,7 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270329T140000
 DTEND;TZID="UTC+03:00":20270329T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:9ae3657932e1f6108947b4d6@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Петина Мари
@@ -577,7 +577,7 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270329T140000
 DTEND;TZID="UTC+03:00":20270329T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:a17c990c7abbd6c47872d90f@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: доц. Явурик Ольг
@@ -595,7 +595,7 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270330T140000
 DTEND;TZID="UTC+03:00":20270330T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:3b68e76438698a183f23e07d@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
@@ -613,7 +613,7 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270330T140000
 DTEND;TZID="UTC+03:00":20270330T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:bdd803b8dbe287337c31a38e@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
@@ -631,7 +631,7 @@ BEGIN:VEVENT
 SUMMARY:Химия
 DTSTART;TZID="UTC+03:00":20270405T140000
 DTEND;TZID="UTC+03:00":20270405T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:3e6fddc98cfcb63388d14a78@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПрепод
  аватель: доц. Дудина Софья Николаевна\nУч
@@ -648,7 +648,7 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270405T154500
 DTEND;TZID="UTC+03:00":20270405T172000
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:557697ea551f8dc4810c2ed1@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Петина Мари
@@ -665,7 +665,7 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270405T154500
 DTEND;TZID="UTC+03:00":20270405T172000
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:f710cac170cc116e2e8e3e52@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: доц. Явурик Ольг
@@ -682,7 +682,7 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270406T140000
 DTEND;TZID="UTC+03:00":20270406T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:ce7374c2cc45c524ca7f19d5@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
@@ -700,7 +700,7 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270406T140000
 DTEND;TZID="UTC+03:00":20270406T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:a706d32b47252ff2cd878cf0@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
@@ -718,7 +718,7 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270412T140000
 DTEND;TZID="UTC+03:00":20270412T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:2e6c3b1d0b8bb570abffe730@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Петина Мари
@@ -736,7 +736,7 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270412T140000
 DTEND;TZID="UTC+03:00":20270412T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:98bc59690b0ebce687387161@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: доц. Явурик Ольг
@@ -754,7 +754,7 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270413T140000
 DTEND;TZID="UTC+03:00":20270413T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:11e07bf99296f377c1420638@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
@@ -772,7 +772,7 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270413T140000
 DTEND;TZID="UTC+03:00":20270413T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:3fd44bbb5a2a4208246c6172@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
@@ -790,7 +790,7 @@ BEGIN:VEVENT
 SUMMARY:Химия
 DTSTART;TZID="UTC+03:00":20270419T140000
 DTEND;TZID="UTC+03:00":20270419T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:17b5333000127c2527984a7e@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПрепод
  аватель: доц. Дудина Софья Николаевна\nУч
@@ -807,7 +807,7 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270419T154500
 DTEND;TZID="UTC+03:00":20270419T172000
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:1f7c9fcf1de579209ac14f02@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Петина Мари
@@ -824,7 +824,7 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270419T154500
 DTEND;TZID="UTC+03:00":20270419T172000
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:6e4072c7a2354ec5ffad3399@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: доц. Явурик Ольг
@@ -841,7 +841,7 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270420T140000
 DTEND;TZID="UTC+03:00":20270420T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:528492428343d79758430ccc@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
@@ -859,7 +859,7 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270420T140000
 DTEND;TZID="UTC+03:00":20270420T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:98c5cdcf08176868956c872a@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
@@ -877,7 +877,7 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270426T140000
 DTEND;TZID="UTC+03:00":20270426T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:96724a3c8a2e283877c6d5e9@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Петина Мари
@@ -895,7 +895,7 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270426T140000
 DTEND;TZID="UTC+03:00":20270426T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:3b32162505798f231058f820@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: доц. Явурик Ольг
@@ -913,7 +913,7 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270427T140000
 DTEND;TZID="UTC+03:00":20270427T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:08ecccd88edb0cb7458d281d@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
@@ -931,7 +931,7 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270427T140000
 DTEND;TZID="UTC+03:00":20270427T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:8d1948e3c0d377a8c3ef7a15@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
@@ -949,7 +949,7 @@ BEGIN:VEVENT
 SUMMARY:Химия
 DTSTART;TZID="UTC+03:00":20270503T140000
 DTEND;TZID="UTC+03:00":20270503T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:658aee35c3221ab7341af765@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПрепод
  аватель: доц. Дудина Софья Николаевна\nУч
@@ -966,7 +966,7 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270503T154500
 DTEND;TZID="UTC+03:00":20270503T172000
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:114cf694753ca936cd2e5c78@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Петина Мари
@@ -983,7 +983,7 @@ BEGIN:VEVENT
 SUMMARY:Системный анализ
 DTSTART;TZID="UTC+03:00":20270503T154500
 DTEND;TZID="UTC+03:00":20270503T172000
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:2c4f3bf4491d57162ad3e888@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: доц. Явурик Ольг
@@ -1000,7 +1000,7 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270504T140000
 DTEND;TZID="UTC+03:00":20270504T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:d47c70775120692e5e35f829@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
@@ -1018,7 +1018,7 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270504T140000
 DTEND;TZID="UTC+03:00":20270504T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:5a3741774bbf49b4ceeee51c@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
@@ -1036,7 +1036,7 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270511T140000
 DTEND;TZID="UTC+03:00":20270511T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:b61a816568993bd110cee4af@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 2 п/г\nПреподаватель: ст.преп. Резниче
@@ -1054,7 +1054,7 @@ BEGIN:VEVENT
 SUMMARY:Прикладное программирование
 DTSTART;TZID="UTC+03:00":20270511T140000
 DTEND;TZID="UTC+03:00":20270511T153500
-DTSTAMP:20270101T142823Z
+DTSTAMP:20270101T231419Z
 UID:623d4a9caa0b97335938237d@belgu-parser
 DESCRIPTION:Тип занятия: Лабораторная\nПодгру
  ппа: 1 п/г\nПреподаватель: доц. Гахова Нина
